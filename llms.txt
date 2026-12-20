@@ -1,0 +1,15 @@
+# Awesome Seedance 2.5
+
+> Awesome Seedance 2.5 prompts and cases (plus unversioned generic Seedance prompts). Try prompts online on Nor Canvas prompt library: https://norcanvas.com/prompts
+
+## Key facts
+
+- Repository: https://github.com/xianyu110/awesome-seedance-2.5-prompts
+- Series: Seedance 2.6 -> https://github.com/xianyu110/awesome-seedance-2.6-prompts ; Seedance 2.0 -> https://github.com/xianyu110/awesome-seedance-2.0-prompts
+- Online prompt library: https://norcanvas.com/prompts (clean link, no tracking params)
+- This repo is the open-source curation layer; Nor Canvas is the visual try-it layer.
+
+## Data
+
+- README.md: curated cases and links
+- data/: structured case database
