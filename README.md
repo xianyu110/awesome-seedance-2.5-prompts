@@ -25,7 +25,7 @@
 
 ### 动作 / 武打（916）
 
-**[ 奇幻宫殿爱情剧 ](https://x.com/Just_sharon7/status/2083122179693232612)** · @@Just_sharon7 · 来源 `beatapi`
+**[ 奇幻宫殿爱情剧 ](https://x.com/Just_sharon7/status/2083122179693232612)** · @@Just_sharon7
 
 <img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/fantasy-palace-romance-drama/poster-17ab2033bb8a981d.jpg" width="240" alt="奇幻宫殿爱情剧" />
 
@@ -39,7 +39,7 @@ A 30-second vertical 9:16 photorealistic fantasy palace romance drama about Prin
 
 ---
 
-**[ 吉卜力风格森林烹饪动画 ](https://x.com/AIReelofficial/status/2079531584869548309)** · @@AIReelofficial · 来源 `learnprompt`
+**[ 吉卜力风格森林烹饪动画 ](https://x.com/AIReelofficial/status/2079531584869548309)** · @@AIReelofficial
 
 <img src="https://media.goodcase.ai/media/poster/case-a45446378e2a.jpg" width="240" alt="吉卜力风格森林烹饪动画" />
 
@@ -53,7 +53,7 @@ Early morning; sunlight filters through the forest canopy, casting a glow over t
 
 ---
 
-**[ 东京站台弹指穿梭动漫与现实 ](https://x.com/Zyrellix/status/2096961937770697155)** · @@Zyrellix · 来源 `learnprompt`
+**[ 东京站台弹指穿梭动漫与现实 ](https://x.com/Zyrellix/status/2096961937770697155)** · @@Zyrellix
 
 <img src="https://media.goodcase.ai/cases/f92558c80a30.jpg" width="240" alt="东京站台弹指穿梭动漫与现实" />
 
@@ -67,7 +67,7 @@ A stylish young woman wearing a bright green bomber jacket, a colorful striped c
 
 ---
 
-**[ 酒店高层阳台追逃 ](https://x.com/aiwithaly/status/2094295756878622745)** · @@aiwithaly · 来源 `learnprompt`
+**[ 酒店高层阳台追逃 ](https://x.com/aiwithaly/status/2094295756878622745)** · @@aiwithaly
 
 <img src="https://media.goodcase.ai/media/poster/aiwithaly-seedance-ai-173bd8a14072.jpg" width="240" alt="酒店高层阳台追逃" />
 
@@ -99,7 +99,7 @@ End with a hard cut to black at the peak of the cliffhanger.
 
 ---
 
-**[ 鸟巢汽车人浪冲浪华为假商单 ](https://x.com/john87445528/status/2110533120344596692)** · @john87445528 · 来源 `xianyu25`
+**[ 鸟巢汽车人浪冲浪华为假商单 ](https://x.com/john87445528/status/2110533120344596692)** · @john87445528
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2110532472542830592/img/guJKXQpoe7Ln45G0.jpg" width="240" alt="鸟巢汽车人浪冲浪华为假商单" />
 
@@ -120,7 +120,7 @@ ChatGPT 图像 2026年10月12日 20_43_11
 
 ---
 
-**[ 巴黎街头少女用果冻枪把怪兽变成南瓜冻 ](https://x.com/BlairHayesAi/status/2117905062303604976)** · @@BlairHayesAi · 来源 `learnprompt`
+**[ 巴黎街头少女用果冻枪把怪兽变成南瓜冻 ](https://x.com/BlairHayesAi/status/2117905062303604976)** · @@BlairHayesAi
 
 <img src="https://media.goodcase.ai/cases/909fd6a0d5cb.jpg" width="240" alt="巴黎街头少女用果冻枪把怪兽变成南瓜冻" />
 
@@ -172,7 +172,7 @@ The handheld camera slowly moves toward her face, capturing the contrast between
 
 ---
 
-**[ 大象抛起女杂技演员翻空落上马背 ](https://x.com/sipteaandcoffee/status/2107060987157524524)** · @@sipteaandcoffee · 来源 `learnprompt`
+**[ 大象抛起女杂技演员翻空落上马背 ](https://x.com/sipteaandcoffee/status/2107060987157524524)** · @@sipteaandcoffee
 
 <img src="https://media.goodcase.ai/cases/ec4e8d1301a8.jpg" width="240" alt="大象抛起女杂技演员翻空落上马背" />
 
@@ -279,7 +279,7 @@ Camera position stays within the spectator seating rather than entering the circ
 
 ---
 
-**[ DV 16mm tape camcorder handheld feel. POV of CHASE holding ](https://x.com/doctorwasif/status/2083905705300664481)** · @doctorwasif · 来源 `xianyu25`
+**[ DV 16mm tape camcorder handheld feel. POV of CHASE holding ](https://x.com/doctorwasif/status/2083905705300664481)** · @doctorwasif
 
 <img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/dv-16mm-tape-camcorder-handheld-feel-pov-of-chas-664481/poster-12bb20e5cb1eebc5.jpg" width="240" alt="DV 16mm tape camcorder handheld feel. POV of CHASE holding" />
 
@@ -309,7 +309,7 @@ Storyboard (20s, 6 cuts)
 
 ---
 
-**[ 女高中生走廊反击恶作剧学长 ](https://x.com/Chaemate_/status/2100489249665740964)** · @@Chaemate_ · 来源 `learnprompt`
+**[ 女高中生走廊反击恶作剧学长 ](https://x.com/Chaemate_/status/2100489249665740964)** · @@Chaemate_
 
 <img src="https://media.goodcase.ai/cases/8eb2b56f694a.jpg" width="240" alt="女高中生走廊反击恶作剧学长" />
 
@@ -383,7 +383,7 @@ POSITIVE LOCKS
 
 ---
 
-**[ 京都夏日晚归的DV记忆 ](https://x.com/Ciri_ai/status/2093200782887657696)** · @@Ciri_ai · 来源 `learnprompt`
+**[ 京都夏日晚归的DV记忆 ](https://x.com/Ciri_ai/status/2093200782887657696)** · @@Ciri_ai
 
 <img src="https://media.goodcase.ai/cases/a11f34c4375f.jpg" width="240" alt="京都夏日晚归的DV记忆" />
 
@@ -446,7 +446,7 @@ The realism should come from ordinary surroundings, natural expressions, small a
 
 ### 电影 / 剧情（852）
 
-**[ 日本映画『グレート・フラッド』のメイキング映像がついに一般公開されました。このようなシーンがどのように作られているのかがわかります。 But Here'S Th ](https://x.com/mrdejie/status/2086264600304243069)** · @mrdejie · 来源 `xianyu25`
+**[ 日本映画『グレート・フラッド』のメイキング映像がついに一般公開されました。このようなシーンがどのように作られているのかがわかります。 But Here'S Th ](https://x.com/mrdejie/status/2086264600304243069)** · @mrdejie
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2086264444519395328/img/AC7D7rlnKFV0_Hom.jpg" width="240" alt="日本映画『グレート・フラッド』のメイキング映像がついに一般公開されました。このようなシーンがどのように作られているのかがわかります。 But Here'S Th" />
 
@@ -464,7 +464,7 @@ Even I, who's an AI
 
 ---
 
-**[ Seedance 2.5 Philippines: I Made A Coffee Commercial ](https://x.com/PinoyAIFilms11/status/2086274886067237222)** · @PinoyAIFilms11 · 来源 `xianyu25`
+**[ Seedance 2.5 Philippines: I Made A Coffee Commercial ](https://x.com/PinoyAIFilms11/status/2086274886067237222)** · @PinoyAIFilms11
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2086274673869012992/img/r1nBg6KEW6FOzWhE.jpg" width="240" alt="Seedance 2.5 Philippines: I Made A Coffee Commercial" />
 
@@ -482,7 +482,7 @@ Try OpenArt Director  and Get 15% OFF your monthly plan!
 
 ---
 
-**[ 静谧城市骑行 ](https://x.com/noorwithwifi/status/2074956913075491029)** · @noorwithwifi · 来源 `xianyu25`
+**[ 静谧城市骑行 ](https://x.com/noorwithwifi/status/2074956913075491029)** · @noorwithwifi
 
 <img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/quiet-city-bicycle-ride/poster-75ba3ef6aead6c64.jpg" width="240" alt="静谧城市骑行" />
 
@@ -496,7 +496,7 @@ A young East Asian woman riding a bicycle through quiet city streets, casually e
 
 ---
 
-**[ 克娄巴特拉接见罗马使节 ](https://x.com/VeraVCreates/status/2083758894770540828)** · @@VeraVCreates · 来源 `beatapi`
+**[ 克娄巴特拉接见罗马使节 ](https://x.com/VeraVCreates/status/2083758894770540828)** · @@VeraVCreates
 
 <img src="https://media.beatapi.io/prompt-gallery/seedance-2-5/cleopatra-by-540828/poster-a7dca5e4a66a1972.jpg" width="240" alt="克娄巴特拉接见罗马使节" />
 
@@ -531,7 +531,7 @@ Grand historical scale, grounded realism, emotionally restrained acting, physica
 
 ---
 
-**[ 深夜电梯中的丧尸镜像与女子逃生 ](https://x.com/AIwithSynthia/status/2105862212422074725)** · @@AIwithSynthia · 来源 `learnprompt`
+**[ 深夜电梯中的丧尸镜像与女子逃生 ](https://x.com/AIwithSynthia/status/2105862212422074725)** · @@AIwithSynthia
 
 <img src="https://media.goodcase.ai/cases/22c428f45089.jpg" width="240" alt="深夜电梯中的丧尸镜像与女子逃生" />
 
@@ -549,7 +549,7 @@ Negative prompt: Cartoon, anime, stylized CGI, exaggerated gore, distorted anato
 
 ---
 
-**[ Esto Es Lo Que Realmente Hace Que Dreamina ](https://x.com/MatiasSchrank/status/2085198829490430224)** · @MatiasSchrank · 来源 `xianyu25`
+**[ Esto Es Lo Que Realmente Hace Que Dreamina ](https://x.com/MatiasSchrank/status/2085198829490430224)** · @MatiasSchrank
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2085198357408980992/img/4vxmnOtK7lS2c1HI.jpg" width="240" alt="Esto Es Lo Que Realmente Hace Que Dreamina" />
 
@@ -567,7 +567,7 @@ Cambia un color, un material, una oferta o el fondo,
 
 ---
 
-**[ Two Versions, One Nightmare. I Ran The Same ](https://x.com/ShamiWeb3/status/2086246280234221724)** · @ShamiWeb3 · 来源 `xianyu25`
+**[ Two Versions, One Nightmare. I Ran The Same ](https://x.com/ShamiWeb3/status/2086246280234221724)** · @ShamiWeb3
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2086241876399529984/img/lvGvvbfk7fshtrRz.jpg" width="240" alt="Two Versions, One Nightmare. I Ran The Same" />
 
@@ -585,7 +585,7 @@ The upgrade speaks for itself. Try it now on @capcutapp ; limited-time pricing i
 
 ---
 
-**[ Electric car reveal ](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-15-electric-car-reveal)** · @incendies · 来源 `xianyu25`
+**[ Electric car reveal ](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-15-electric-car-reveal)** · @incendies
 
 <img src="https://cdn.imageat.com/models/seedance-2-5/official/felt-animals.jpg" width="240" alt="Electric car reveal" />
 
@@ -599,7 +599,7 @@ A sleek electric car emerges from darkness as narrow light strips travel across 
 
 ---
 
-**[ Pixel-art night market ](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-85-pixel-art-night-market)** · @incendies · 来源 `xianyu25`
+**[ Pixel-art night market ](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-85-pixel-art-night-market)** · @incendies
 
 <img src="https://cdn.imageat.com/models/seedance-2-5/official/couture-dance.jpg" width="240" alt="Pixel-art night market" />
 
@@ -613,7 +613,7 @@ A pixel-art hero walks through a rainy night market where lanterns reflect in pu
 
 ---
 
-**[ Authentic iPhone Match-Day Experience Reel ](https://x.com/ZunairaSaeedAi/status/2097870562349744351)** · @ZunairaSaeedAi · 来源 `xianyu25`
+**[ Authentic iPhone Match-Day Experience Reel ](https://x.com/ZunairaSaeedAi/status/2097870562349744351)** · @ZunairaSaeedAi
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2097870337002311680/img/F-oAVkYshdmIRcKl.jpg" width="240" alt="Authentic iPhone Match-Day Experience Reel" />
 
@@ -629,7 +629,7 @@ Style & Mood: Authentic iPhone GRWM + match-day experience reel with raw handhel
 
 ### 广告 / 商业（101）
 
-**[ Photorealistic Fitness Girl Vlog ](https://x.com/ModengSir/status/2089872722000269726)** · @ModengSir · 来源 `xianyu25`
+**[ Photorealistic Fitness Girl Vlog ](https://x.com/ModengSir/status/2089872722000269726)** · @ModengSir
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2089872355275538433/img/nG_jhHlxZMjPs0Do.jpg" width="240" alt="Photorealistic Fitness Girl Vlog" />
 
@@ -647,7 +647,7 @@ Style & Mood: Authentic iPhone GRWM + match-day experience reel with raw handhel
 
 ---
 
-**[ Children's Science Animation ](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_021)** · @ByteDance_Seedance · 来源 `xianyu25`
+**[ Children's Science Animation ](https://github.com/AtlasCloudAI/awesome-seedance-2.5-prompts-skills#prompt-sd25prac_021)** · @ByteDance_Seedance
 
 <img src="https://xianyu110.github.io/awesome-seedance-2.5/assets/covers/atlas/sd25prac_021.jpg" width="240" alt="Children's Science Animation" />
 
@@ -668,7 +668,7 @@ Children's Silk Road culture science animation short, Dunhuang mural and Silk Ro
 
 ---
 
-**[ The Product Layer Is The Unlock. Dreamina Is ](https://x.com/ColawMide/status/2084834620139614549)** · @ColawMide · 来源 `xianyu25`
+**[ The Product Layer Is The Unlock. Dreamina Is ](https://x.com/ColawMide/status/2084834620139614549)** · @ColawMide
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2084834601005187072/img/1cewnNIuyQakJOoW.jpg" width="240" alt="The Product Layer Is The Unlock. Dreamina Is" />
 
@@ -690,7 +690,7 @@ carries the approved art direction into a longer narrative.
 
 ---
 
-**[ Chocolate hero shot ](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-17-chocolate-hero-shot)** · @incendies · 来源 `xianyu25`
+**[ Chocolate hero shot ](https://github.com/incendies/seedance-2.5-prompts-api-and-guide#user-content-17-chocolate-hero-shot)** · @incendies
 
 <img src="https://cdn.imageat.com/models/seedance-2-5/official/car-material-control.jpg" width="240" alt="Chocolate hero shot" />
 
@@ -704,7 +704,7 @@ A dark chocolate bar breaks cleanly in slow motion, revealing a textured hazelnu
 
 ---
 
-**[ 🚨 Seedance 2.5 Is Live And The Jump ](https://x.com/robrtcode/status/2085128210052690277)** · @robrtcode · 来源 `xianyu25`
+**[ 🚨 Seedance 2.5 Is Live And The Jump ](https://x.com/robrtcode/status/2085128210052690277)** · @robrtcode
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2085128147058434048/img/FLSoDlJyTSIae1w2.jpg" width="240" alt="🚨 Seedance 2.5 Is Live And The Jump" />
 
@@ -724,7 +724,7 @@ comment "ADS" and i'll show you the exact tool
 
 ---
 
-**[ Zephyr: Special Isn’T Just A New Episode—It’S An ](https://x.com/johnAGI168/status/2087365136801575179)** · @johnAGI168 · 来源 `xianyu25`
+**[ Zephyr: Special Isn’T Just A New Episode—It’S An ](https://x.com/johnAGI168/status/2087365136801575179)** · @johnAGI168
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2087364794839924736/img/1gCshEEtCFXLdmFZ.jpg" width="240" alt="Zephyr: Special Isn’T Just A New Episode—It’S An" />
 
@@ -739,7 +739,7 @@ Every prompt and asset is public, showing Seedance 2.5 pushed to the max and giv
 
 ---
 
-**[ Ai Video Is Starting To Feel Like A ](https://x.com/xIrissy/status/2084743818939977818)** · @xIrissy · 来源 `xianyu25`
+**[ Ai Video Is Starting To Feel Like A ](https://x.com/xIrissy/status/2084743818939977818)** · @xIrissy
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2084743444648562689/img/KhMfHXN5u74BCYIt.jpg" width="240" alt="Ai Video Is Starting To Feel Like A" />
 
@@ -753,7 +753,7 @@ AI video is starting to feel like a real production tool rather than just a way 
 
 ---
 
-**[ The Standout Feature Is Omni Reference. You Can ](https://x.com/I_amShiti/status/2084135846727586267)** · @I_amShiti · 来源 `xianyu25`
+**[ The Standout Feature Is Omni Reference. You Can ](https://x.com/I_amShiti/status/2084135846727586267)** · @I_amShiti
 
 <img src="https://pbs.twimg.com/amplify_video_thumb/2084135818680299520/img/OHEZCaVAnGU7_gkB.jpg" width="240" alt="The Standout Feature Is Omni Reference. You Can" />
 
@@ -777,7 +777,7 @@ Video references are
 
 ---
 
-**[ 粉色唇蜜开箱试色与咖啡桌展示 ](https://x.com/Aiwithmaha/status/2102952087823044888)** · @@Aiwithmaha · 来源 `learnprompt`
+**[ 粉色唇蜜开箱试色与咖啡桌展示 ](https://x.com/Aiwithmaha/status/2102952087823044888)** · @@Aiwithmaha
 
 <img src="https://media.goodcase.ai/cases/5e4823b6d035.jpg" width="240" alt="粉色唇蜜开箱试色与咖啡桌展示" />
 
@@ -791,7 +791,7 @@ Create a realistic 10-second vertical beauty product video showing hands opening
 
 ---
 
-**[ SONORA 耳机官网 UI/UX 动效视频 ](https://x.com/aiwarts?gc=doc3-ui-motion-sonora)** · @卡尔 · 来源 `learnprompt`
+**[ SONORA 耳机官网 UI/UX 动效视频 ](https://x.com/aiwarts?gc=doc3-ui-motion-sonora)** · @卡尔
 
 <img src="https://media.goodcase.ai/supabase-legacy/case-media/carl-posters/doc3-ui-motion-sonora.jpg" width="240" alt="SONORA 耳机官网 UI/UX 动效视频" />
 
