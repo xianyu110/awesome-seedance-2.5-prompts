@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.5-prompts",
  "model": "Seedance 2.5 / 2.5 Baseline",
- "updated_at": "2026-12-20",
- "count": 2019,
+ "updated_at": "2026-12-21",
+ "count": 2020,
  "sources": [
   {
    "id": "beatapi",
@@ -74,7 +74,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 996,
+   "full": 997,
    "link-only": 0
   },
   "xianyu25": {
@@ -67875,6 +67875,39 @@
    "ratio": null,
    "image": "https://pbs.twimg.com/amplify_video_thumb/2112008639317938176/img/oTJvvrdeS9HacUqG.jpg",
    "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "81a0afee3e",
+   "added_at": "2026-12-21",
+   "keys": [
+    "fp:416df876b5ce4b9e",
+    "t:e19b9b14452a0f52",
+    "x:2133531904125305338"
+   ],
+   "mode": "full",
+   "prompt": "Midjourney V9（4K）で生成した画像をSeedance 2.5（4K）で動画生成すると服のディテールまで綺麗でリアルに生成できます。\nMidjourneyは参考画像を使った編集も強化されています。そしてNano Banana 3もピクセル単位で一貫性を保つことができるようになったため、画像1枚から複数構図やパターンの生成も簡単になりました。Nano Bananaは最大8Kまで対応。Midjourneyとの相性がますます良くなっています。\nただしNano Banana 3を使って純粋にプロンプトから生成すると8KであってもMidjourneyのディテールには及びません。\nあくまで編集最強といった感じです。\nSeedanceは今月2.6がCapCut先行でリリースされるので、リアル系の動画もさらに強化されるはずです。\n映像だけみるとAIとわからないレベルまで到達していて、これから本当に楽しみです。\n▼動画プロンプト\n手に持ったカメラを自分の襟元へ引き寄せる。カメラそのものが空間を移動し、顔の高さから弧を描いて下がりながら、肩の横へ回り込む。見る角度は、正面の高い位置から、肩の真横の低い位置へ大きく変わる。",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@sakisuta_",
+    "url": null
+   },
+   "title": "镜头从双人面部弧降至蕾丝肩侧",
+   "title_zh": "镜头从双人面部弧降至蕾丝肩侧",
+   "title_en": null,
+   "original_url": "https://x.com/sakisuta_/status/2133531904125305338",
+   "video_url": "https://media.goodcase.ai/cases/9ab7c037f92c.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/4b30ec8614f4.jpg",
+   "model": "Seedance 2.5/Seedance Nano Banana/Seedance Midjourney V9",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/4b30ec8614f4.jpg",
+   "category": "音乐 / MV",
    "also_in": []
   }
  ]

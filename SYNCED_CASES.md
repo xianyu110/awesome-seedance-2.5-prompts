@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.5 / 2.5 Baseline）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **2019** 条案例，最后同步：**2026-12-20**。结构化数据见 `data/cases.json`。
+> 共 **2020** 条案例，最后同步：**2026-12-21**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -2015,7 +2015,7 @@
 - [真人舞蹈对比](https://x.com/sailorv321/status/2083129374786949560) — sailorv321 · `Seedance 2.5` · 来源 `xianyu25`
 - [真人双人高速舞蹈练习](https://x.com/sailorv321/status/2083090842814996920) — @sailorv321 · `Seedance 2.5 Baseline` · 来源 `beatapi`
 
-### 音乐 / MV（33）
+### 音乐 / MV（34）
 
 - [女教师用英语从一数到十并比手势](https://x.com/omidaziz/status/2131120922119778569) — @omidaziz · `Seedance 2.5/Seedance Kling` · 来源 `learnprompt`
 - [Edf - Full Video👇(I Forgot One Scene!)👌 Found](https://x.com/pluribuslab/status/2086576240966746247) — neuralshockwave · `Seedance 2.5` · 来源 `xianyu25`
@@ -2050,12 +2050,13 @@
 - [Angelic K-Pop Dance Continuous Take](https://x.com/MinChun1981/status/2097871429744435615) — MinChun1981 · `Seedance 2.5` · 来源 `xianyu25`
 - [This Behind The Scenes Of House Of The](https://x.com/AivorixFilm/status/2086989752373563609) — AivorixFilm · `Seedance 2.5` · 来源 `xianyu25`
 - [公路骑行者卡入脚踏加速](https://x.com/Alanamahim779/status/2111796019252072907) — Alanamahim779 · `Seedance 2.5` · 来源 `xianyu25`
+- [镜头从双人面部弧降至蕾丝肩侧](https://x.com/sakisuta_/status/2133531904125305338) — @sakisuta_ · `Seedance 2.5/Seedance Nano Banana/Seedance Midjourney V9` · 来源 `learnprompt`
 
 ## 来源统计
 
 | 来源仓库 | 许可 | 完整提示词 | 仅链接 |
 |---|---|---:|---:|
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 996 | 0 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 997 | 0 |
 | [xianyu25](https://github.com/xianyu110/awesome-seedance-2.5) | MIT | 930 | 0 |
 | [beatapi](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) | MIT | 57 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-seedance-2.6-guides) | CC-BY-4.0 | 0 | 36 |
