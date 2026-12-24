@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.5-prompts",
  "model": "Seedance 2.5 / 2.5 Baseline",
- "updated_at": "2026-12-21",
- "count": 2020,
+ "updated_at": "2026-12-24",
+ "count": 2029,
  "sources": [
   {
    "id": "beatapi",
@@ -74,7 +74,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 997,
+   "full": 1006,
    "link-only": 0
   },
   "xianyu25": {
@@ -67908,6 +67908,303 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/4b30ec8614f4.jpg",
    "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "071545b2dc",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:b3988daea6de36cf",
+    "t:9ba622a85625a118",
+    "x:2135316075965567134"
+   ],
+   "mode": "full",
+   "prompt": "Duration: 32 seconds\nAspect Ratio: 16:9 \n\nScene Description:\n\nA bright Korean high school classroom with large windows, wooden desks, a green chalkboard and students wearing navy and white sailor-style school uniforms. A quiet schoolgirl with dark hair tied back sits at her desk, holding a pencil. She appears innocent, but secretly possesses extraordinary powers.\n\nScene-by-Scene Sequence:\n\nScene 1 (0–5 seconds): The Schoolgirls\n\nShow three Korean schoolgirls in navy school uniforms standing together inside a bright classroom. One girl smiles confidently while the others watch. Cut to the main girl sitting at her desk, calmly writing with a pencil.\n\nScene 2 (5–10 seconds): Unexpected Intruders\n\nTwo men dressed in black suddenly crash through the classroom windows. Glass shatters dramatically as they enter. Students react with shock while the girl remains surprisingly calm.\n\nScene 3 (10–15 seconds): The Hidden Fighter\n\nShow the schoolgirl holding her pencil and looking toward the intruders. She calmly raises her hand and prepares to defend herself. Her expression changes from innocent to focused.\n\nScene 4 (15–21 seconds): Supernatural Fight\n\nThe two attackers launch themselves toward her. She uses extraordinary speed and martial arts skills to dodge their attacks. Show the attackers being thrown through the air in dramatic slow motion, with realistic movement and cinematic camera tracking.\n\nScene 5 (21–26 seconds): The Mysterious Power\n\nShow the girl standing calmly in the classroom with her pencil. Cut to an empty classroom and then a close-up of a mysterious supernatural effect appearing on the wall and lockers.\n\nScene 6 (26–32 seconds): The Final Reveal\n\nTransition to a beautiful school rooftop under a bright blue sky. A mysterious girl wearing a flowing white outfit stands facing the school building. Finish with an extreme close-up of a young woman's face, revealing a glowing red eye and a subtle mysterious smile.\n\nVisual Quality:\n\nPhotorealistic Korean characters, consistent faces and outfits, realistic classroom details, dramatic glass-breaking effects, fluid martial arts choreography, supernatural visual effects, cinematic slow motion, natural lighting, smooth transitions and professional film color grading.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@MalikAi883",
+    "url": null
+   },
+   "title": "教室里持笔舞刃的水手服少女",
+   "title_zh": "教室里持笔舞刃的水手服少女",
+   "title_en": null,
+   "original_url": "https://x.com/MalikAi883/status/2135316075965567134",
+   "video_url": "https://media.goodcase.ai/cases/61341b2c4cf4.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/75794b72108f.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/75794b72108f.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "2b0800a388",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:51e890e3142f969a",
+    "t:313f1b5ffcf33f95",
+    "x:2135211887034056990"
+   ],
+   "mode": "full",
+   "prompt": "Midjourney V9 × Nano Banana 3 × Seedance 2.5 — how real can AI video get? 👀\n\nNo dramatic camera movements. No fancy transitions. Just a 9-second close-up.\n\nLook closely at the natural skin texture, individual eyelashes, delicate hair strands, subtle eye movements, and effortless blinking.\n\nWhat amazes me isn't just the visual detail. It's how natural those tiny movements feel.\n\nAI realism is no longer just about creating a beautiful face. It's about making every little expression feel human.\n\n▼ Video Prompt\n\nCreate an exactly 9-second photorealistic video in 9:16, 24fps, 216 frames, 720 × 1280.\nA continuous extreme close-up of a young adult East Asian woman, captured with a fixed camera.\nShe looks near the camera, gently shifts her gaze to the right, briefly closes her eyes, slowly turns into a side profile, looks upward, and gradually returns her gaze toward the camera.\nPreserve facial identity, natural skin pores, individual eyelashes, iris details, facial moles, realistic lip texture, and delicate strands of black hair.\nSoft natural window lighting, realistic eye reflections, subtle breathing, and consistent exposure.\nNo cuts. No exaggerated expressions. Every movement should feel subtle, natural, and human.\n\nCould you tell this was AI-generated without being told?\n\nTry Seedance 2.5 on Ima Studio 👇\nhttps://t.co/lOcJipR8Yx\n\n#Midjourney #NanoBanana3 #Seedance25 #AIVideo #AIRealism #Photorealism #ImaStudio",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ImaStudio_ai",
+    "url": null
+   },
+   "title": "东亚年轻女性面部特写与自然眼神",
+   "title_zh": "东亚年轻女性面部特写与自然眼神",
+   "title_en": null,
+   "original_url": "https://x.com/ImaStudio_ai/status/2135211887034056990",
+   "video_url": "https://media.goodcase.ai/cases/e0feada2ad1b.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/62f52dcc08c6.jpg",
+   "model": "Seedance 2.5/Seedance Nano Banana/Seedance Midjourney V9",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/62f52dcc08c6.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "816b7459b7",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:1a8af567ee88af10",
+    "t:e24a300c04190257",
+    "x:2122944103554154787"
+   ],
+   "mode": "full",
+   "prompt": "ULTRA-PHOTOREALISTIC cinematic VFX, 15 seconds SCREEN TIME, ONE continuous take, fixed 24mm lens. Preserve the uploaded ivory motorcycle, exposed dark machinery, black saddle, exactly two inline hollow ring wheels, amber accents and adult rider in matte-black armor and full-face helmet. Approximately 300 km/h along one coherent firebreak. Eight connected camera paths inside its open air corridor. No cuts or zooms.\n\nFIRST FRAME: The rider already hangs far LEFT from the speeding bike, LEFT pistol raised. A RED gun scout fires ahead-right while a BLACK hook drone reaches the RIGHT boot. Above the road ahead, a gigantic forked redwood tips toward their route, backlit by a fire tornado. GREY refuge remains visible. Four shots in two pairs. GLOBAL quarter-speed only at 1.3-1.6 and 7.8-8.1; all motion slows together.\n\n0-1 | CAMERA 1, DIAGONAL AERIAL PURSUIT: Start at 40 meters and descend toward the active fight. Right grip and right peg anchor his hang as he fires TWO shots across the bike. Red’s wing guard cracks. Its burst tears bark from the road edge beside his shoulder while an earthquake crack opens beside the front tire. Black reaches the exposed right boot.\n1-2 | CAMERA 2, FAST RIGHT-SIDE DESCENT: Reach RIGHT profile at 5 meters. He holsters LEFT, restores both grips and anchors the LEFT peg. As black’s light hook closes, he lifts hips and drives RIGHT heel outward into its cage. Quarter-speed shows contact and the hook missing the boot. Black deflects outward with a bent jaw but stays airborne. Restore the right peg.\n\n2-4 | CAMERA 3, RISING FRONT-QUARTER SWEEP: SECOND 2-3: rise to 12 meters and reveal the tree crown tearing the light gate from the EXISTING parallel fire-service track. Its descending trunk threatens to seal the old road. SECOND 3-4: descend outward into RIGHT profile as black tries a second shoulder grab. Right grip retained, he sweeps LEFT forearm across to knock its cage from his helmet, restores both grips and drives RIGHT boot into it, LEFT peg anchored. Black hits the falling crown outside the lane and is crushed.\n4-5 | CAMERA 4, HIGH FORWARD CROSSOVER: Climb through clear road air to 15 meters and pass into front-left lead. He commits to the newly opened shallow branch as the enormous trunk seals the original road. A diagonal gate brace sweeps through outer boot space. Both grips retained, he lifts BOTH feet onto the saddle in a compact crouch, clears it and restores the original pegs.\n\n5-7 | CAMERA 5, LOW LEFT PROFILE MATCH: Drop alongside to 4 meters. Damaged red overtakes ahead-right and fires again. He hangs far LEFT from right grip and peg, draws LEFT and fires TWO final shots. Its exposed gun pod breaks. Red changes to a ram while a long broken limb swings into the road ahead.\n7-10 | CAMERA 6, OUTWARD BROADSIDE CRANE: He holsters and restores both grips as the camera widens and rises to 8 meters. The limb clears the bike but crosses upright torso space. He springs from the pegs, releases both grips and tucks ABOVE it while the motorcycle travels straight BELOW. Quarter-speed reveals both paths. He lands on the SAME pegs and catches both grips by 9.1. Red follows the upright ramming line and hits the limb after he clears, splitting its damaged cage into burning branches.\n\n10-13 | CAMERA 7, FRONT OVERTAKE TO FLIGHT PROFILE: Accelerate ahead, then swing outward to retain crossing and original granite landing together. The quake splits the middle of the existing arched crossing. He compresses and launches from its supported approach lip across the genuine separation. Keep body centered and trajectory fixed. Show landing near 12.8 and visible knee-and-elbow absorption.\n13-15 | CAMERA 8, WIDENING AERIAL REVERSE REVEAL: Overtake beyond GREY refuge and climb to 150 meters, looking BACK. Bike and granite foreground, forked tree and shattered crossing middle, pale watchtower distant. At 14.5 a whole row of giant redwoods breaks loose. Their chained falls funnel the fire tornado through the abandoned road. The opening forked tree disappears inside a colossal orange wall.\n\nCONTINUITY: The crown exposes an existing track. Black keeps its first damage until the second counter destroys it. Red’s dead gun stays dead; its ram ends at the limb the rider clears. Keep missed edges 0.5-2 meters away, all remounts visible and camera paths clear of trees.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@umesh_ai",
+    "url": null
+   },
+   "title": "Seedance 15 秒一镜摩托追逐 VFX",
+   "title_zh": "Seedance 15 秒一镜摩托追逐 VFX",
+   "title_en": null,
+   "original_url": "https://x.com/umesh_ai/status/2122944103554154787",
+   "video_url": "https://media.goodcase.ai/cases/8e63ddccfaf8.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/2da6653cdd2b.jpg",
+   "model": "Seedance",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/2da6653cdd2b.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "a8da8428ac",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:72eb6dc8bf0b8942",
+    "t:59a0855d796f020f",
+    "x:2122145632093954129"
+   ],
+   "mode": "full",
+   "prompt": "Ultra-realistic live-action fantasy film look, Hollywood quality, 4K, 35mm lens, shallow depth of field, warm golden afternoon sunlight, rich natural colors, detailed dragon scales, wet saliva sheen, hay straw, rope fibers, soft dust particles in the light. Medieval hillside farm yard: stone cottage with a smoking chimney, a wooden three-legged stool, a thick coiled rope, a big red apple in a wicker basket, a haystack, a hanging iron lantern, a wooden bucket of water, colorful bunting flags, rolling green hills.\n\nMatch Daisy and the giant dragon exactly to the references; keep appearance, color, clothing and features consistent throughout. Daisy: young woman, dark hair in a bun, cream blouse with rolled sleeves, brown apron, long brown skirt. Dragon: pale pink-white scales, pink spines, golden eyes, tens of meters long, gentle, loyal, pet-like; always show its full body in wide or medium-wide shots. Only these two characters.\n\nAudio: natural English dialogue with accurate lip-sync. Daisy has a warm, expressive young female voice. The dragon never speaks, only huffs, whimpers, rumbles, gulps and purrs. Realistic sound effects: creaking rope, thud of landing in hay, crunching apple, wet lick sounds, bird chirps, wind in the bunting flags. Soft cinematic orchestral score that swells at big moments and goes quiet at gentle ones.\n\n0-4s (medium-wide, slow push-in): Dragon lies in the yard, one cheek puffed up, pawing at its jaw and whimpering softly. Daisy walks up with a wooden stool and a lantern, worried. Daisy: \"Poor baby. Open wide, let me take a look.\" Dragon shakes its huge head and clamps its mouth shut, eyes wide with fear.\n\n4-9s (close-up, then low angle): Daisy holds up a red apple. Dragon sniffs it and opens its mouth just a crack. Daisy climbs on the stool and peeks in with the lantern: \"I see it! A wobbly tooth.\" Dragon's huge tongue suddenly licks her face from chin to forehead, leaving her hair standing up. Daisy, deadpan, dripping: \"Thank you. Very helpful.\"\n\n9-14s (wide, then side shot): Daisy ties the thick rope around the loose tooth and the other end around her own waist. Dragon panics, eyes crossing. Daisy counts: \"One... two... THREE!\" She pulls with all her might. The rope snaps and Daisy flies backward through the air, landing in the haystack. Straw sticks out of her hair. Daisy, from inside the hay: \"Okay... that did NOT work.\"\n\n14-19s (close-up on the dragon, macro on the apple): Dragon watches, ashamed, ears drooping. Daisy climbs out of the hay, brushes herself off, and smiles gently. She offers the apple on her palm: \"No more pulling. Just one big bite. Slowly.\" Dragon takes a careful, nervous bite.\n\n19-25s (extreme close-up, then wide): CRUNCH! The apple pops out the loose tooth. It flies in a slow arc and lands in Daisy's open hand. Dragon freezes, eyes crossed, feeling the gap with its tongue. Daisy holds up the tiny tooth: \"Look! It's out! You were so brave!\" Dragon stares at the tooth, eyes sparkling with pride.\n\n25-30s: Dragon takes a happy breath and whistles through the gap, a funny high note that sways the bunting flags. Daisy bursts out laughing and hugs its nose. Dragon purrs, tail wagging gently. Wide golden sunset shot, flags fluttering.\n\nRealistic rope, hay and saliva physics, micro-expressions, expressive acting, giant scale, warm humor. No slow motion, modern objects, subtitles, text or watermark.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ElsaSofia__AI",
+    "url": null
+   },
+   "title": "Seedance 2.5 Daisy 给巨龙拔牙 30s",
+   "title_zh": "Seedance 2.5 Daisy 给巨龙拔牙 30s",
+   "title_en": null,
+   "original_url": "https://x.com/ElsaSofia__AI/status/2122145632093954129",
+   "video_url": "https://media.goodcase.ai/cases/629c02d51ee1.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/71d1627f022d.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/71d1627f022d.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "b5f4bcaa4e",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:4cfe920e247afcec",
+    "t:637e1781c5cac177",
+    "x:2135384098806071413"
+   ],
+   "mode": "full",
+   "prompt": "Create a highly realistic, cinematic Korean high-school classroom scene with a fun, unexpected supernatural twist.\n\nThe video opens with a beautiful, bright classroom during a normal school day. Students wearing elegant Korean school uniforms are quietly studying, writing in notebooks, chatting softly, and sitting at their desks. A young schoolgirl with long, flowing dark brown hair is sitting near the window, concentrating on her notebook. Natural sunlight streams through the large classroom windows, creating a soft cinematic atmosphere.\n\nSuddenly, a school backpack begins vibrating mysteriously on the classroom floor. The students notice something strange and turn their heads toward it. Within seconds, the backpack suddenly bursts with a dramatic magical flash of orange light, glowing sparks, swirling smoke, and a powerful cinematic energy wave. The unexpected shock sends the schoolgirl dramatically flying backward above her desk in a stylized, gravity-defying action moment, while her hair and school uniform move naturally through the air. Nearby students react with exaggerated expressions of surprise, their notebooks and school supplies scattering across the classroom.\n\nCut to a dynamic slow-motion shot of the flying backpack surrounded by glowing orange energy and cinematic smoke. The camera follows the unexpected chaos with smooth tracking movements, realistic motion blur, and dramatic lighting.\n\nThe scene then transitions to a quiet school hallway. A teenage schoolboy wearing the same Korean school uniform suddenly slides into the frame and lands sitting on the polished hallway floor, looking completely confused and surprised. His scattered pencils, notebooks, and school supplies lie around him. He looks around as if wondering what just happened.\n\nEnd with a memorable cinematic close-up of his shocked facial expression, followed by a brief humorous pause.\n\nVisual Style: Ultra-photorealistic Korean school drama aesthetic, cinematic action-comedy, realistic human expressions, natural skin texture, detailed school uniforms, beautiful classroom lighting, realistic hair physics, smooth camera transitions, dynamic slow motion, atmospheric smoke, glowing magical effects, professional cinematography, 4K quality, 24 FPS.\n\nConsistency: Maintain the same student appearances, hairstyles, uniforms, classroom environment, and visual identity throughout the entire video.\n\nNegative Prompt: Cartoon style, anime, plastic skin, CGI-looking characters, distorted faces, extra fingers, unnatural body movements, flickering, duplicate students, inconsistent uniforms, blurry frames, poor physics, random scene changes, low-resolution visuals.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@Anaya2581",
+    "url": null
+   },
+   "title": "教室书包爆出橙光掀飞学生",
+   "title_zh": "教室书包爆出橙光掀飞学生",
+   "title_en": null,
+   "original_url": "https://x.com/Anaya2581/status/2135384098806071413",
+   "video_url": "https://media.goodcase.ai/cases/49b7bfdf7bec.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/10469f8957a1.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/10469f8957a1.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "c48fd02986",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:b8b0a40c4c56ce4e",
+    "t:1d1d4abaef3c2304",
+    "x:2135111125352288459"
+   ],
+   "mode": "full",
+   "prompt": "Seedance 2.5 vs Seedance 2.6 vs MAGI-2 vs HappyWan vs Kling 4.5 vs Muse Video 2\n\nMy biggest test yet on @Wivyai with one of my trickiest prompts.\n\nFor Seedance 2.5, I used one of my older videos. For Seedance 2.6 and Muse Video 2, I used the versions made by the Wivy team.\n\nI made the other three myself just for this post.\n\nI also converted all six videos to 60 fps.\n\nMy take:\n\n1. The new models did really well overall. I think Seedance finally has some serious competition.\n\n2. Personally, I still think Seedance is the best. And I actually like 2.5 MORE than 2.6.\n\n3. Seedance is a lot more expensive than the others.\n\nWivy text-to-video prices per second:\n\nSeedance 2.5\n480p $0.09 · 720p $0.21 · 1080p $0.52\n\nSeedance 2.6\n720p $0.303 · 1080p $0.746 · 4K $1.213\n\nMAGI-2\n1080p $0.0784\n\nHappyWan\n480p $0.0375 · 720p $0.075 · 1080p $0.15\n\nKling 4.5 Preview\n480p $0.049 · 1080p $0.167\n\nMuse Video 2\n720p $0.096\n\n4. Almost every clip you see here was either the first or second take. I gave myself two tries max.\n\n5. I was really impressed with HappyWan, Kling and MAGI-2. I’d actually put HappyWan in second place. I’m still not sold on Muse Video 2, though.\n\n6. Here’s how I’d rank them:\n\n1st — Seedance 2.5\n2nd — HappyWan\n3rd — Seedance 2.6\n4th — Kling 4.5\n5th — MAGI-2\n6th — Muse Video 2\n\nI KNOW a lot of you love Muse, but it still looks a bit plasticky to me. It’s definitely fast and cheap, but the footage looks cheaper too. Hard to argue with that price though.\n\nWhat do you guys think?\n\nHere’s the PROMPT I used ⬇️\n\n15 seconds. Nine shots with clean cuts. Photorealistic live-action domestic comedy with two adult actors. No reference images needed. No dialogue, music, captions or logos.\n\nCAMERA AND LOOK\n\nHandheld DV 16mm tape camcorder feel. Film the scene as if a friend standing near the television caught a private joke between a couple. Tiny natural hand tremors, slightly imperfect framing, soft tape texture, restrained highlights. The first frame already shows both faces and both pizza slices. It starts just a touch soft; focus settles on his eyes as he glances sideways. Keep the pinch, her reaction and the final gag clearly in focus.\n\nLate-afternoon light comes through one window beside the sofa. Soft shadows under their chins, fine facial hair visible in the sidelight, natural skin texture, a few loose hairs, real fabric creases. The same light and skin tones carry across every cut. Their expressions are small enough to feel private. The close-ups let us catch them.\n\nTHE COUPLE\n\nMILA is a striking 20-year-old American brunette. Long dark-brown hair in a high, slightly messy ponytail, expressive brown eyes, softly defined lashes, natural matte skin and tiny stud earrings. She has a slim athletic figure with a very large, full bust, very full rounded buttocks, a narrow waist, a flat stomach and lean arms and legs. Preserve these proportions in every shot, seated and standing.\n\nShe wears a fitted pale-pink cropped camisole with thin lavender straps, a low scoop neckline and tiny purple hearts. Matching short pajama shorts with lavender piping, a small bow at the waistband and cream fluffy slippers. A strip of bare waist is visible between her top and shorts. When she sits leaning slightly toward him, her skin makes a small natural crease on the side where her waist bends.\n\nHer husband is in his twenties, with wavy dark-brown hair, thick eyebrows, brown eyes, light stubble and an athletic build. Black ribbed tank top, navy lounge shorts with white piping and a white drawstring, gray slippers. His sense of humor is written all over his face. He thinks this is going to be funny.\n\nROOM AND POSITIONS\n\nA beige sofa faces an offscreen television. From the television side, he sits on screen left and Mila sits close beside him on screen right. His RIGHT hand holds his pizza. His free LEFT hand rests between them, beside Mila’s RIGHT hip. Mila holds her own pizza in her LEFT hand. A small oval coffee table and one empty white plate sit in front of her. The kitchen doorway is just beyond her end of the sofa on screen right. Keep this geography consistent.\n\nTHE 15 SECONDS\n\n0.0–0.8 — THE GLANCE. Frontal medium two-shot at seated eye level. They are already eating pepperoni pizza and watching television. Mila chews, absorbed in the show. He looks sideways at her, then drops his gaze to the little crease above her waistband. Only his eyes move. Cut on that downward glance.\n\n0.8–2.8 — THE PINCH. Close-up of Mila’s bare right side, with the lavender waistband at the bottom of frame. His left hand enters from screen left. Thumb and fingertips gently catch a small fold of skin, give it one short sideways tug toward him, then release it. Show the whole gesture in one take. Her side flinches at the touch. His fingers open and withdraw. The little crease settles immediately. Her clothes stay where they are.\n\n2.8–4.0 — THE INSULT LANDS. Tight two-shot. Mila turns toward him, still holding her slice. He deliberately looks at the pizza in HER hand, then straight into her eyes. One eyebrow lifts. The corner of his mouth curls into a smug little grin. His own piece is still plainly visible in his right hand. Let that pointed look carry the entire joke.\n\n4.0–5.4 — MILA GETS IT. Close on her face with the tip of her pizza low in frame. She follows his glance down to her slice. Her chewing stops halfway through. She looks back up at him from under her brows, lips pressed together. Hold on her genuinely offended stare for half a beat. She stays silent.\n\n5.4–7.9 — SHE LEAVES. Back to the frontal two-shot. Without taking another bite, Mila leans forward, sets her slice on the white plate, lets go, then stands. Two brisk steps take her out through the kitchen doorway on screen right. Her ponytail swings with the turn. He watches her leave. His grin lingers.\n\n7.9–10.2 — HIS BITE. Stay with him alone. He settles deeper into the cushion, closes his eyes and takes a particularly generous bite of HIS OWN pizza. He pulls the slice away, leaving a clear bite mark. A blissful little smile as he chews. Give him one full, unhurried beat to enjoy it. A faint metallic clink comes from the kitchen. He keeps chewing.\n\n10.2–12.0 — SHE’S BACK. Wider frontal shot. Mila steps back in from screen right holding a black frying pan low beside her right thigh. She stops next to his left knee. He opens his eyes. First he sees her face, then his gaze drops to the pan. His chewing slows to a stop. One audible gulp. His bitten slice hangs halfway to his mouth.\n\n12.0–13.0 — HIS VIEW. From his seated eye level, look up at Mila. The edge of his bitten pizza is visible in the lower-right foreground. She looks him straight in the eye with the same offended expression, puts her other hand on the handle and lifts the pan overhead. Cut at the top of the lift.\n\n13.0–15.0 — THE BONK. Three-quarter two-shot from the television side. He is seated left, Mila stands right, the pan already raised. One quick, playful stage bonk with a lightweight foam prop that looks like a black frying pan. From this angle the base briefly overlaps his curls. One hollow metallic CLONK lands exactly as he flinches and his shoulders jump. The pan immediately bounces clear. Mila lowers it to her side.\n\nHe sits perfectly still, eyes open, suddenly very serious. He still has the pizza in his hand. As the metallic ring dies away, the soft tip of his slice slowly droops. Mila watches him, still annoyed. Hold both faces and the drooping pizza in the final frame.\n\nSOUND AND CONTINUITY\n\nQuiet room tone, faint indistinct television ambience, chewing, the little tap of her plate, slippers on the floor, kitchen clink, gulp, then the single comic bonk. Exactly two pizza slices throughout. Hers stays on the plate after she leaves. His stays in his right hand and keeps its bite mark. Mila’s expression stays offended through the ending. The only smile after the pinch belongs to him, right up until he sees the pan.\n\n#AIVideo",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@YourAlphaMom",
+    "url": null
+   },
+   "title": "沙发上吃披萨的情侣生活喜剧",
+   "title_zh": "沙发上吃披萨的情侣生活喜剧",
+   "title_en": null,
+   "original_url": "https://x.com/YourAlphaMom/status/2135111125352288459",
+   "video_url": "https://media.goodcase.ai/cases/ead899eee323.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/582636d3dcfc.jpg",
+   "model": "Seedance 2.5/Seedance Kling/Seedance Muse",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/582636d3dcfc.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "e576b41198",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:791787567d99abbf",
+    "t:df6c9428698c1a72",
+    "x:2124683934642618484"
+   ],
+   "mode": "full",
+   "prompt": "Prompt:\nScene context: One continuous 30-second chase shot on a straight Paris pedestrian street at blue dusk in spring. The man from @Image1 and @Image2 throws a small silver dart. The dart flies in one dead-straight line down the center of the street at a constant height of 1.15 meters, with no curves and no turns. The camera flies 45 cm (1.5 feet) behind the dart’s tail, at the same speed, so the dart is always large in the frame and every hit lands right in front of the lens. Everything the dart hits sits on its straight line: a girl’s balloon, a bus that crosses the street, a fire ring, a taxi that crosses the street, hanging paper flowers, a pink balloon, a balloon cluster and a wooden target. The dart passes near people, never through them, and every person it passes reacts with shock. The camera follows through every opening the dart makes. Everyone in frame is a Parisian, in Paris.\n\nLocation map: Foreground: wet blue-grey cobbles with scattered pink-white blossom petals. Midground: cream limestone Haussmann facades with wrought-iron balconies, café terraces with rattan chairs, bottle-green and burgundy awnings, red tabac lozenge signs, brass globe pendant lamps. Background: an arch of flowering cherry trees under a pale silver overcast sky. The street is straight, 8 meters wide and about 200 meters long. The dart’s flight line runs along the center axis of the street. Light comes from the overcast sky and from warm amber café lamps at the sides.\n\nFirst frame and blocking: A stable shot from behind and just over the left shoulder of the man from @Image1 and @Image2. The back of his head, with short black coily hair and the shaved line design from @Image2, and the hood of his royal blue windbreaker fill the left third of the frame. His right hand is raised beside his head with a small silver dart between two fingers, tip pointing straight down the street. Ahead on the right, a man in a navy peacoat walks away from camera. Far down the street, Parisians in trench coats and striped knits are already moving. A small girl holding a pink balloon to her mouth is visible far ahead. Everyone moves from frame one.\n\nFormat mode: One continuous shot, the camera does not cut on its own. Seamless passes only at the stated seconds. Real-time speed throughout.\n\nOptics: Rectilinear lens. FOV per segment, no drift mid-segment: 0.0 to 0.9s at 47°, 0.9s to 30.0s at 63°. The dart stays in sharp focus, and the background focus shifts to the next target as the dart nears it. Natural motion blur.\n\nCamera: After release at 0.9s, the camera swings forward past the man’s hand and settles 45 cm (1.5 feet) behind the dart’s tail and 10 cm above its line, matching its speed within 5%. The dart is a small silver dart about 12 cm long with a star-shaped cross at the tail. It sits in the lower center of the frame, pointing away from the lens, and fills about one-fifth of the frame width. The camera moves in a dead-straight line with the dart, with only a 1 cm handheld tremor and no banking or sideways drift. It flies through the same gaps the dart opens: the broken windows, the fire ring, the taxi cabin. Everything ahead of the dart stays in clear view above it. Sensor character: wide tonal latitude, soft highlight roll-off on the pale sky, lifted shadows.\n\nAction:\n\n0.0-0.9s: the man from @Image1 and @Image2 winds his right arm back 40 cm, then snaps his wrist forward. The dart leaves his fingers at 0.9s. The camera pushes past his hand and locks in 45 cm behind the dart.\n\n0.9-3.0s: the dart accelerates from 0 to 70 km/h, then eases to 25 km/h by 3.0s, flying straight. People on both sides smear into horizontal blur as the dart passes 1 meter from them: a woman in a camel trench, a man in a Breton top, a cyclist, a waiter, an older man in a beret. They jerk their heads toward the sound. Red tabac signs streak at the edges.\n\n3.0-4.7s: ahead stands a Parisian girl of eight in a mustard rain jacket, with her mouth at 1.1 meters. She is blowing up a normal medium pink party balloon about 25 cm across, the neck of the balloon between her lips, her fingers pinching it. Her head is tilted so the balloon bulges to the camera’s right, centered on the dart’s line, and her face sits 25 cm to the left of the line. The dart flies straight into the right side of the balloon and pops it at 4.7s.\n\n4.7-7.0s: the balloon is gone, torn to shreds that snap outward. A ragged strip of pink rubber about 6 cm long, the neck of the balloon, stays pinched between her lips and her fingers, its torn edge fluttering. The dart passes 25 cm to the right of her cheek, not touching her. The camera follows and sees her eyes widen to full circles above the torn strip. Blossom petals swirl in the wake. Two women walking nearby spin around, startled.\n\n7.0-9.7s: a white-and-green Paris city bus crosses the street ahead at 15 km/h, left to right, side-on to the dart, so that one window sits exactly on the dart’s line at 9.7s. The dart keeps flying straight at 25 km/h. Behind the glass sit a young woman in a cream knit and a man in a white shirt, seated side by side facing the aisle.\n\n9.7-10.3s: a star-shaped crack opens in the near-side window, spreads to a web, and the window bursts inward as the dart punches through. The camera flies into the cloud of glass fragments a split second later.\n\n10.3-11.0s: the dart flies straight across the width of the bus, from the near side to the far side, passing 30 cm in front of the young woman’s face. She flinches, presses both hands over her face and squeezes her eyes shut. The man in white leans away. Passengers turn and stare. The camera follows right behind it.\n\n11.0-11.5s: the dart punches through the far-side window, which bursts outward in a spray of glass onto the street. The camera follows through the second opening. The dart is still on the same straight line down the street.\n\n11.5-15.0s: a street performer in a black waistcoat and red headband stands 20 meters ahead, swinging a fire hoop in widening arcs. The ring swings onto the dart’s line, and at 14.5s the dart passes straight through its center. The camera follows through a split second later. The performer stands 40 cm to one side and his eyes follow the dart. Pedestrians nearby step back.\n\n15.0-17.0s: a black Paris taxi with a lit roof sign drives across the street ahead at 20 km/h, right to left, side-on to the dart. Its driver’s side faces the camera and both side windows are rolled down. The driver is a man in glasses and a pale blue shirt, hands on the wheel, and a window sits on the dart’s line.\n\n17.0-19.0s: the driver turns his head toward the dart. His eyes widen, his mouth drops open 2 cm and his eyebrows jump. The dart flies straight in through the near-side window, passes 30 cm from his face, crosses the cabin, and exits through the far-side window. The camera follows the same straight path through the cabin.\n\n19.0-21.0s: ahead stands a market stall with a red-and-white striped awning and hanging pastel paper flowers. A Parisienne in her sixties, in a pale blue wool coat and scarf, leans toward the dart with her right hand stretched out, fingers spread.\n\n21.0-23.0s: the dart flies straight past her fingertips with 20 cm of clearance and tears through a hanging strand of paper flowers. They burst across the frame and tumble past the camera. A large pink balloon floats ahead on the line and the dart pops it at 23.0s.\n\n23.0-26.8s: a cluster of ten balloons in orange, teal, red, blue, yellow, lilac and pink is tied to the stall post, with the orange balloon on the dart’s line. A stall woman in a navy floral dress stands at the left, looking on. The dart approaches at 12 km/h.\n\n26.8-27.2s: the dart pops the orange balloon, which bursts into curled rubber shreds that fly past the camera.\n\n27.2-29.6s: a narrow Paris side street, still on the same line. A wooden target board with black and white rings and a red bullseye stands on an easel 15 meters ahead, its center at 1.15 meters. A woman in a pink coat walks by on the right and turns her head. The dart accelerates to 30 km/h and the camera keeps pace behind it.\n\n29.6-30.0s: the dart sinks into the bullseye. The camera brakes hard and stops 45 cm behind it. The board shudders for 0.4 seconds, then settles with the dart quivering at center.\n\nPerformance: Faces carry real skin texture, with visible pores, living eyes and catch-lights from the sky. Every person the dart passes reacts in order: eyes widen first, then mouth, then shoulders pull back. The girl’s eyes go from half to full over 6 frames above the torn balloon strip in her lips. The woman in the bus flinches with her shoulders first, then covers her face.\n\nPhysics: Blossom petals drift down at 2 km/h and swirl in the dart’s wake. Balloon rubber stretches taut, then snaps back in curled shreds. Glass fragments fly in the dart’s direction and catch the light. The fire ring pushes hot air outward and bends the background by 2%. Paper flowers tumble with air drag. The wooden board shudders on impact.\n\nLighting: Soft overcast key from above at 6000K, giving flat, wrapping light on faces. Warm 2800K amber from café pendant lamps and shop windows creates pools of light along both sides of the street. The fire ring adds a hard warm orange glow to nearby faces, walls and the dart’s metal for about 1.5 seconds. Haze visible at 60 meters depth.\n\nColor grade: Muted and desaturated base, about 20% saturation, with cool blue-grey cobbles and a silver-white sky. Shadows are cool slate with lifted blacks near 5%. Highlights are soft and slightly pink where blossoms catch the sky. Saturated accents punch out against the grey: red tabac lozenges, bottle-green awnings, the pink balloons, the red-and-white market awning, the balloon cluster. The fire is the warmest point in the piece. Fine natural film grain across the frame.\n\nWardrobe: Camel and navy trench coats, striped Breton knits, silk scarves, leather totes, one beret. Fabrics are matte and slightly damp from dusk air.\n\nAudio: Natural sound only, no music. A fabric flick and a rising whoosh at launch. Distant café murmur in French. A sharp rubber snap at the first balloon. Bus engine and air brakes. Glass cracking, then a bright shatter, then a second shatter at the far window. Passengers gasp. A deep fire roar that swells then drops. Taxi engine and a short “Oh là là” from the driver. Paper rustle, a dull balloon pop, another balloon pop, then a clean wood thunk at 29.6s.\n\nStyle: Photoreal cinematic commercial film look, shallow depth of field, fine grain, natural motion blur, true-to-life skin, fabric and stone texture.\n\nOutput settings: 16:9, 24 fps, 30 seconds, one take, real-time speed throughout.\n\nPositive locks: The dart flies in one dead-straight line along the street’s center axis at a constant 1.15 meters height, from 0.9s to 30.0s. The camera stays 45 cm (1.5 feet) behind the dart’s tail the whole time, and the dart stays in the lower center of the frame at about one-fifth of the frame width. The bus and the taxi cross the street side-on, and the dart passes straight through each from the near side to the far side. The dart passes beside every person with 20 to 40 cm of clearance, and every person stays unharmed and visibly shocked. The girl’s balloon is a medium 25 cm party balloon, and its torn neck stays in her mouth after the pop. Everyone is Parisian and the street is Parisian from first frame to last. The thrower matches @Image1 and @Image2 exactly: face, hair, beard, royal blue windbreaker and dark grey trousers. The girl’s mustard jacket, the taxi’s black body and the bus’s white-and-green livery stay identical throughout. No cuts. One continuous take.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ElsaSofia__AI",
+    "url": null
+   },
+   "title": "Seedance 2.5 巴黎行人街 30 秒一镜追逐",
+   "title_zh": "Seedance 2.5 巴黎行人街 30 秒一镜追逐",
+   "title_en": null,
+   "original_url": "https://x.com/ElsaSofia__AI/status/2124683934642618484",
+   "video_url": "https://media.goodcase.ai/cases/08d79606ad1b.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/9aa3e50718fd.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/9aa3e50718fd.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "f069dbec5c",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:d069fc942484b50d",
+    "t:9a24f5930ef82f6d",
+    "x:2121552645588725802"
+   ],
+   "mode": "full",
+   "prompt": "THE SCHOOLGIRL FIGHTER — ELECTRIC COMBAT\n\nDuration: 25 seconds\nAspect Ratio: 16:9\n\nStyle: Photorealistic Korean live-action action scene, cinematic martial arts, supernatural energy effects.\n\nCHARACTER CONSISTENCY\n\nMain Female Character: A young East Asian woman with long, loose, straight black hair. She wears a white zip-up athletic jacket with dark stripes running down the sleeves, navy blue track pants, and white athletic sneakers. Her expression is serious, focused, and fearless. Preserve her exact face, hairstyle, outfit, and body proportions in every shot.\n\nMale Opponents: Several young East Asian schoolboys with short black hair, wearing dark navy school sweaters or blazers, white shirts, dark ties, and dark trousers. Keep their school uniforms consistent throughout.\n\nLOCATION AND ENVIRONMENT\n\nA large indoor school sports hall or gymnasium with a polished wooden floor, tall windows along one side, and long wall-mounted storage shelves filled with neatly stacked red and dark-colored sports mats or equipment.\n\nSeveral loose white papers and small objects are scattered across the floor during the fight. Maintain the same gym layout, shelves, windows, lighting, and floor throughout.\n\nSHOT 1 — 0–2 SECONDS: THE GIRL STANDS ALONE\n\nBegin with a medium-wide frontal shot of the young woman standing in front of the long gym storage shelves.\n\nShe wears a white athletic jacket and navy track pants. Her arms are slightly extended and her posture is firm. She looks forward with a serious expression.\n\nThe gym shelves and stacked sports equipment are clearly visible behind her.\n\nSHOT 2 — 2–4 SECONDS: THE BOYS APPROACH\n\nCut to a wider angle. Several schoolboys wearing dark uniforms approach the girl from the opposite side of the gym.\n\nOne boy in the foreground moves closer to confront her while the others remain behind him. The girl turns toward the approaching opponents and prepares to defend herself.\n\nUse a handheld-style cinematic camera movement to establish the tension.\n\nSHOT 3 — 4–6 SECONDS: THE FIRST ATTACK\n\nThe nearest boy steps forward and throws a punch toward the girl.\n\nShe quickly raises her arm and blocks or counters his attack. Her long black hair swings with the sudden movement.\n\nThe camera moves closer to capture the physical contact and the first exchange of blows.\n\nSHOT 4 — 6–9 SECONDS: THE ELECTRIC PUNCH\n\nThe girl launches a powerful forward punch toward one of the schoolboys.\n\nAs her fist connects, intense blue-white electrical energy flashes around her forearm and fist. Bright sparks and glowing energy surround the point of impact.\n\nThe male opponent recoils backward from the force of the punch.\n\nUse a dynamic close-up of the glowing fist followed by a wider shot showing the boy being thrown backward.\n\nSHOT 5 — 9–12 SECONDS: THE BOYS FALL\n\nThe girl continues fighting as the other schoolboys move toward her.\n\nShe performs a fast defensive movement and strikes another opponent. One boy falls toward the wooden floor while another loses his balance nearby.\n\nShow the opponents falling naturally with realistic body movement. The girl remains standing and maintains her fighting stance.\n\nSHOT 6 — 12–15 SECONDS: THE SPINNING COUNTERATTACK\n\nA schoolboy moves toward the girl from the front.\n\nShe ducks and turns her body rapidly, using the momentum to launch a spinning martial-arts counterattack.\n\nHer long black hair and white jacket move naturally with the rotation. One opponent is knocked off balance while another remains behind her.\n\nUse a low-angle action camera and realistic motion blur.\n\nSHOT 7 — 15–19 SECONDS: THE POWERFUL HIGH KICK\n\nThe girl raises her leg and delivers a powerful high side kick toward another schoolboy.\n\nHer white sneaker comes prominently into the foreground as the camera captures the kick from a dramatic low angle.\n\nThe opponent is forced backward and loses his balance. The polished wooden floor, scattered papers, gym shelves, and other fallen boys remain visible.\n\nUse a brief slow-motion moment at the peak of the kick, then return to normal speed.\n\nSHOT 8 — 19–22 SECONDS: THE FINAL COUNTER\n\nCut to a medium action shot of the girl extending another powerful kick toward a remaining opponent.\n\nThe boy braces himself and moves backward under the impact. The other opponents are down or recovering in the background.\n\nA light cloud of dust and disturbed air moves across the gym floor. Keep the fight grounded in the same indoor location.\n\nSHOT 9 — 22–25 SECONDS: THE FINAL HERO CLOSE-UP\n\nThe fight stops.\n\nThe girl stands alone in the center of the gym, facing the camera. Her long black hair falls naturally around her shoulders. Her white athletic jacket and navy track pants remain unchanged.\n\nA soft haze of dust is visible behind her, with the gym shelves and windows blurred in the background.\n\nShe slowly raises her face and looks directly into the camera with a calm, confident, intense expression.\n\nEnd on a cinematic close-up of her face.\n\nCAMERA AND CINEMATOGRAPHY\n\nPhotorealistic live-action martial-arts cinematography.\n\nUse:\n\n- Medium-wide opening shot of the girl.\n- Wide shot introducing the schoolboy opponents.\n- Close-up of the first defensive exchange.\n- Dramatic close-up of the blue-white electric punch.\n- Dynamic wide shots of opponents falling.\n- Low-angle spinning martial-arts action.\n- Extreme foreground perspective during the high kick.\n- Final stable cinematic close-up of the girl.\n\nUse realistic body mechanics, believable martial-arts movement, natural hair physics, accurate foot contact, and controlled cinematic motion blur.\n\nSPECIAL EFFECTS\n\nBlue-white electrical energy appears briefly around the girl's fist during the powerful punch. Use bright but realistic sparks, a short energy flash, and subtle glowing particles.\n\nDo not cover the characters' faces with effects. Keep the electrical energy limited to the punch rather than turning the entire gym into a fantasy environment.\n\nAUDIO DESIGN\n\nIndoor gym ambience, footsteps on the wooden floor, clothing movement, punch and kick impact sounds, brief electrical crackling during the energy punch, bodies hitting the floor, and subtle room echo.\n\nNo dialogue, no narration, no subtitles, no background song required.\n\nSTRICT NEGATIVE PROMPT\n\nNo character identity changes, no hairstyle changes, no outfit changes, no extra female characters, no duplicated opponents, no weapons, no guns, no blood, no gore, no graphic injuries, no changing gym location, no outdoor scenes, no school classroom, no superhero costume, no excessive lightning, no cartoon style, no anime style, no distorted hands, no extra fingers, no extra limbs, no floating bodies, no random text, no watermark.\n\nFINAL OUTPUT: Create a coherent 25-second photorealistic Korean school-fight action sequence. Follow the exact progression: a young woman in a white athletic jacket stands in a gym, several uniformed schoolboys approach her, the first confrontation begins, she delivers a blue-white energy punch, multiple boys are knocked off balance, she performs fast martial-arts counters and a dramatic high kick, then stands alone and looks directly into the camera for the final hero shot.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ElsaSofia__AI",
+    "url": null
+   },
+   "title": "Seedance 2.5 体育馆电光格斗 25 秒",
+   "title_zh": "Seedance 2.5 体育馆电光格斗 25 秒",
+   "title_en": null,
+   "original_url": "https://x.com/ElsaSofia__AI/status/2121552645588725802",
+   "video_url": "https://media.goodcase.ai/cases/d22d3d21f7b0.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/f2bc1afc68b2.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/f2bc1afc68b2.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "f2dd18db2b",
+   "added_at": "2026-12-24",
+   "keys": [
+    "fp:0681d18dc9c65183",
+    "t:4a13c99c140e9814",
+    "x:2123282204507926713"
+   ],
+   "mode": "full",
+   "prompt": "Create a 30-second ultra-photorealistic Korean zombie-disaster thriller set aboard a packed wide-body jet flying at night.\n\nCharacters: Character A is the female lead. Preserve her exact reference face, hairstyle, outfit and body proportions throughout. A Korean flight attendant in a navy uniform with a red scarf, a sweating middle-aged man in a gray suit (Patient Zero), ordinary passengers turning into zombies, and a Korean pilot.\n\nEnvironment: Consistent airplane cabin with blue seats, two aisles, dim purple-blue lighting, overhead bins, yellow oxygen masks, front galley, beverage cart and reinforced cockpit door. Night clouds and a distant illuminated city outside.\n\n15 rapid cinematic shots (2 seconds each):\n\n1. Quiet flight, passengers sleeping; heroine listening to headphones.\n2. Patient Zero trembles, sweats and develops dark neck veins.\n3. Violent turbulence, flickering lights and falling luggage.\n4. First passenger transforms and attacks.\n5. Oxygen masks drop as zombies emerge.\n6. Heroine escapes toward the front, pursued by infected passengers.\n7. Flight attendant rams a metal beverage cart into zombies.\n8. Heroine and attendant barricade the galley.\n9. Infected passenger breaks through the cockpit door.\n10. Pilot turns into a zombie and collapses onto controls.\n11. Plane suddenly dives toward the city.\n12. Zero-gravity chaos: heroine floats among oxygen masks and debris.\n13. Terrified heroine sees the approaching city through the window.\n14. She grips the flight attendant's hand as the plane descends.\n15. Exterior shot: jet crashes behind the night skyline in a massive orange fireball. Smash cut to black.\n\nCinematography: Hollywood blockbuster realism, practical zombie makeup, dramatic close-ups, symmetrical aisle shots, handheld action, dynamic tracking, realistic physics, motion blur and seamless spatial continuity. Color grading transitions from cool blue to flashing red and fiery orange.\n\nAudio: Jet engines, turbulence, screams, zombie snarls, oxygen mask hiss, beverage cart impacts, cockpit alarms, English \"PULL UP\" warning and final explosion. No narration.\n\nNegative: No identity or outfit changes, duplicated characters, extra limbs, cartoon effects, fantasy powers, weapons, excessive gore, subtitles, random text or watermarks.\n\nGoal: A coherent, terrifying, high-budget Korean zombie aviation disaster with escalating tension and a spectacular cinematic ending.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@doctorwasif",
+    "url": null
+   },
+   "title": "Seedance 2.5 韩式丧尸空难 30 秒",
+   "title_zh": "Seedance 2.5 韩式丧尸空难 30 秒",
+   "title_en": null,
+   "original_url": "https://x.com/doctorwasif/status/2123282204507926713",
+   "video_url": "https://media.goodcase.ai/cases/92a5a2970db5.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/09be110609b4.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/09be110609b4.jpg",
+   "category": "动作 / 武打",
    "also_in": []
   }
  ]
