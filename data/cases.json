@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.5-prompts",
  "model": "Seedance 2.5 / 2.5 Baseline",
- "updated_at": "2026-12-24",
- "count": 2029,
+ "updated_at": "2026-12-25",
+ "count": 2031,
  "sources": [
   {
    "id": "beatapi",
@@ -74,7 +74,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 1006,
+   "full": 1008,
    "link-only": 0
   },
   "xianyu25": {
@@ -68205,6 +68205,72 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/09be110609b4.jpg",
    "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "25c315dab0",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:fa20e1fda17b5670",
+    "t:d41aaeda8c97b04f",
+    "x:2135782830781182030"
+   ],
+   "mode": "full",
+   "prompt": "Watch closely from the very first second.\n\nSeedance 2.5 on @FishCreativeHQ \n\nPrompt\n\nCreate a 30-second ultra-realistic cinematic romantic comedy video with Hollywood-level production quality, natural acting, realistic facial expressions, charming romantic chemistry, and an unexpected comedic twist. All dialogues must be spoken in English with authentic British accents and accurate natural lip-sync.\n\nScene 1 – Runaway Bride (0–5 seconds)\n\nOutside a magnificent European Gothic church during autumn, a beautiful blonde bride wearing a luxurious white wedding gown and a long flowing bridal veil is running away from her wedding. Wedding guests desperately chase after her, trying to stop her.\n\nShe quickly opens the rear passenger door of a black vintage Rolls-Royce and climbs inside, breathless and panicked.\n\nImportant continuity: The groom is already sitting on the right side of the rear passenger seat before the bride opens the door. He must be clearly visible inside the car as she enters from the left side and sits beside him. Maintain their seating positions throughout the entire video.\n\nBride (panicked): “Drive! I'm not getting married!”\n\nScene 2 – Unexpected Stranger (5–10 seconds)\n\nThe car accelerates away from the church. The bride turns toward the handsome young man sitting beside her. He has slightly messy black hair, round glasses, and wears a luxurious black embroidered wedding suit.\n\nHe looks at her with a calm, slightly amused expression.\n\nGroom: “Neither am I.”\n\nBride (surprised): “Wait, you're running away from your own wedding too?”\n\nGroom: “As of ten minutes ago.”\n\nScene 3 – Unexpected Connection (10–17 seconds)\n\nThey exchange surprised and curious glances. Warm golden sunlight streams through the car windows, illuminating their faces. The camera alternates between cinematic close-ups, capturing their subtle expressions and growing romantic chemistry.\n\nBride: “My parents arranged the whole thing.”\n\nGroom: “So did mine.”\n\nBride: “I don't even know what he looks like.”\n\nGroom: “That makes two of us.”\n\nScene 4 – Celebration (17–22 seconds)\n\nThey burst into genuine laughter and enthusiastically high-five each other. Their playful interaction creates a charming and spontaneous romantic moment.\n\nBride (excited): “Congratulations! We've escaped!”\n\nStill laughing, the groom reaches into his inner jacket pocket and pulls out an elegant ivory wedding invitation with an intricate golden border.\n\nGroom: “Look at this ridiculous wedding invitation.”\n\nScene 5 – The Plot Twist (22–30 seconds)\n\nThe camera cuts to an over-the-shoulder shot from behind the couple, revealing the front of the wedding invitation from their perspective. A smooth cinematic zoom reveals beautifully embossed golden lettering that reads exactly:\n\nTHE WEDDING OF\nDRACONIA\n&\nPOTTER\nThe invitation's printed front must face the couple. The reverse side must remain completely blank. The text must be correctly spelled, clearly readable, stable, and never mirrored.\nThe bride's smile suddenly disappears. She slowly turns toward the groom with a shocked expression. The background music dramatically pauses.\nBride (shocked): “I'm Draconia.”\n\nThe groom looks down at the invitation again, then slowly turns toward her in complete disbelief.\n\nGroom (confused): “I'm Potter.”\n\nThey stare at each other in stunned silence, suddenly realizing they have accidentally escaped from their own wedding together.\n\nHold their awkward eye contact for a brief comedic moment, followed by a playful musical sting and a smooth fade to black.\n\nVisual & Audio Settings\n\nUltra-realistic 4K cinematic quality.\n\nHollywood romantic comedy aesthetic.\n\nWarm golden sunlight and beautiful autumn scenery.\n\nSmooth cinematic tracking shots and expressive close-ups.\nConsistent character identities, facial features, hairstyles, and outfits.\nNatural human movements and realistic body language.\nAuthentic British English accents.\nAccurate dialogue synchronization and natural lip movements.\nPlayful romantic background music.\nRealistic footsteps, wedding guests, car door, engine, and tyre sound effects.\n16:9 landscape aspect ratio.\nExactly 30 seconds.\nNo watermark, subtitles, or additional text except the wedding invitation.\nNegative Prompt & Continuity Instructions\nNo empty rear seat before the bride enters, no sudden character appearances, no disappearing groom, no switching seating positions, no wardrobe changes, no facial inconsistencies, no artificial blur, no split-screen effects, no visible compositing seams, no distorted hands, no unnatural movements, no incorrect dialogue assignment, no overlapping voices, no mirrored text, no writing on the back of the invitation, no misspelled names, no excessive camera shaking, and no unrealistic transitions.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@Just_sharon7",
+    "url": null
+   },
+   "title": "逃婚新娘在车内撞见同样逃婚的新郎",
+   "title_zh": "逃婚新娘在车内撞见同样逃婚的新郎",
+   "title_en": null,
+   "original_url": "https://x.com/Just_sharon7/status/2135782830781182030",
+   "video_url": "https://media.goodcase.ai/cases/f25220acabf7.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/5d9512e7dfd2.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/5d9512e7dfd2.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "92cb59c731",
+   "added_at": "2026-12-25",
+   "keys": [
+    "fp:7e607fb7128c7b6b",
+    "t:c8f3387e32c9b7ed",
+    "x:2135375586201838043"
+   ],
+   "mode": "full",
+   "prompt": "Create a 30-second ultra-realistic cinematic luxury airport travel vlog featuring a beautiful 28-year-old woman with long, well-styled brunette hair, expressive eyes, and an elegant beige blazer paired with a sophisticated outfit. She is standing inside a stunning modern international airport, holding the camera and speaking naturally with a warm, confident smile. \nShe shares her travel experience while walking slowly through the spacious airport terminal, occasionally turning the camera to showcase the impressive architecture, massive glass windows, luxury shops, flight information screens, arriving passengers, and airplanes visible outside. Include beautiful wide-angle airport shots, smooth camera movements, realistic facial expressions, natural hand gestures, and perfectly synchronized lip movements.\nMaintain consistent character appearance, realistic human movements, natural airport ambience, soft cinematic lighting, and premium travel-vlog aesthetics. The overall video should feel like a professionally filmed luxury travel influencer vlog with stunning visuals and immersive storytelling.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@haroontechx",
+    "url": null
+   },
+   "title": "米色西装女子在现代机场口播旅行",
+   "title_zh": "米色西装女子在现代机场口播旅行",
+   "title_en": null,
+   "original_url": "https://x.com/haroontechx/status/2135375586201838043",
+   "video_url": "https://media.goodcase.ai/cases/30ee9c3a35e9.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/2679e992305e.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/2679e992305e.jpg",
+   "category": "电影 / 剧情",
    "also_in": []
   }
  ]

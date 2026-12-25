@@ -27,11 +27,11 @@
 
 > 由 GitHub Actions 每日从多个公开仓库合并、去重、署名后自动生成。图片为原帖/官方外链，提示词点开即可复制。
 
-**当前合计 2029 条案例**（2026-12-24 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
+**当前合计 2031 条案例**（2026-12-25 更新）· 完整索引见 [SYNCED_CASES.md](SYNCED_CASES.md)，结构化数据见 `data/cases.json`。
 
 ### 🖼️ 图文案例速览（打开即看）
 
-### 动作 / 武打（924）
+### 动作 / 武打（925）
 
 **[ 奇幻宫殿爱情剧 ](https://x.com/Just_sharon7/status/2083122179693232612)** · @@Just_sharon7
 
@@ -452,7 +452,7 @@ The realism should come from ordinary surroundings, natural expressions, small a
 
 ---
 
-### 电影 / 剧情（853）
+### 电影 / 剧情（854）
 
 **[ 日本映画『グレート・フラッド』のメイキング映像がついに一般公開されました。このようなシーンがどのように作られているのかがわかります。 But Here'S Th ](https://x.com/mrdejie/status/2086264600304243069)** · @mrdejie
 
@@ -813,7 +813,7 @@ Create a realistic 10-second vertical beauty product video showing hands opening
 
 ---
 
-> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **2029** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
+> 以上为图文速览（每类最多 10 条，共 30 条）。完整 **2031** 条见 [SYNCED_CASES.md](SYNCED_CASES.md)。
 
 同步逻辑见 `scripts/sync.py`，上游清单见 `sources.yml`，可在 Actions 页面手动触发。
 <!-- SYNC:END -->
