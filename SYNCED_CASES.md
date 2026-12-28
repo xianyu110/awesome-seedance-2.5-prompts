@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.5 / 2.5 Baseline）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **2031** 条案例，最后同步：**2026-12-25**。结构化数据见 `data/cases.json`。
+> 共 **2034** 条案例，最后同步：**2026-12-28**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -58,7 +58,7 @@
 - [可控编辑 2 输出](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group2/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
 - [可控编辑 1 输出](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group1/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
 
-### 动作 / 武打（926）
+### 动作 / 武打（927）
 
 - [奇幻宫殿爱情剧](https://x.com/Just_sharon7/status/2083122179693232612) — @Just_sharon7 · `Seedance 2.5 Baseline` · 来源 `beatapi`
 - [吉卜力风格森林烹饪动画](https://x.com/AIReelofficial/status/2079531584869548309) — @AIReelofficial · `Seedance 2.5` · 来源 `learnprompt`
@@ -986,6 +986,7 @@
 - [Seedance 2.5 体育馆电光格斗 25 秒](https://x.com/ElsaSofia__AI/status/2121552645588725802) — @ElsaSofia__AI · `Seedance 2.5` · 来源 `learnprompt`
 - [Seedance 2.5 韩式丧尸空难 30 秒](https://x.com/doctorwasif/status/2123282204507926713) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
 - [逃婚新娘在车内撞见同样逃婚的新郎](https://x.com/Just_sharon7/status/2135782830781182030) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
+- [圣诞教室奶油整蛊后缠进彩灯](https://x.com/alizagori1/status/2136733459309609158) — @alizagori1 · `Seedance 2.5` · 来源 `learnprompt`
 
 ### 动漫 / 风格化（7）
 
@@ -1118,7 +1119,7 @@
 - [十人偶像演唱会](https://x.com/WORLDCOINPEPE/status/2083199858928955627) — WORLDCOINPEPE · `Seedance 2.5` · 来源 `xianyu25`
 - [视觉特效 1](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/16-9/169-1.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
 
-### 电影 / 剧情（870）
+### 电影 / 剧情（871）
 
 - [日本映画『グレート・フラッド』のメイキング映像がついに一般公開されました。このようなシーンがどのように作られているのかがわかります。 But Here'S Th](https://x.com/mrdejie/status/2086264600304243069) — mrdejie · `Seedance 2.5` · 来源 `xianyu25`
 - [Seedance 2.5 Philippines: I Made A Coffee Commercial](https://x.com/PinoyAIFilms11/status/2086274886067237222) — PinoyAIFilms11 · `Seedance 2.5` · 来源 `xianyu25`
@@ -1990,6 +1991,7 @@
 - [樱花季韩剧感闺蜜咖啡散步](https://x.com/ayzalnooor24521/status/2112008707974554083) — ayzalnooor24521 · `Seedance 2.5` · 来源 `xianyu25`
 - [东亚年轻女性面部特写与自然眼神](https://x.com/ImaStudio_ai/status/2135211887034056990) — @ImaStudio_ai · `Seedance 2.5/Seedance Nano Banana/Seedance Midjourney V9` · 来源 `learnprompt`
 - [米色西装女子在现代机场口播旅行](https://x.com/haroontechx/status/2135375586201838043) — @haroontechx · `Seedance 2.5` · 来源 `learnprompt`
+- [雪夜女孩帮迷路小驯鹿找到圣诞老人](https://x.com/ItsAnayaNoor/status/2136693904502325548) — @ItsAnayaNoor · `Seedance 2.5` · 来源 `learnprompt`
 
 ### 角色 / 一致性（32）
 
@@ -2026,7 +2028,7 @@
 - [真人舞蹈对比](https://x.com/sailorv321/status/2083129374786949560) — sailorv321 · `Seedance 2.5` · 来源 `xianyu25`
 - [真人双人高速舞蹈练习](https://x.com/sailorv321/status/2083090842814996920) — @sailorv321 · `Seedance 2.5 Baseline` · 来源 `beatapi`
 
-### 音乐 / MV（34）
+### 音乐 / MV（35）
 
 - [女教师用英语从一数到十并比手势](https://x.com/omidaziz/status/2131120922119778569) — @omidaziz · `Seedance 2.5/Seedance Kling` · 来源 `learnprompt`
 - [Edf - Full Video👇(I Forgot One Scene!)👌 Found](https://x.com/pluribuslab/status/2086576240966746247) — neuralshockwave · `Seedance 2.5` · 来源 `xianyu25`
@@ -2062,12 +2064,13 @@
 - [This Behind The Scenes Of House Of The](https://x.com/AivorixFilm/status/2086989752373563609) — AivorixFilm · `Seedance 2.5` · 来源 `xianyu25`
 - [公路骑行者卡入脚踏加速](https://x.com/Alanamahim779/status/2111796019252072907) — Alanamahim779 · `Seedance 2.5` · 来源 `xianyu25`
 - [镜头从双人面部弧降至蕾丝肩侧](https://x.com/sakisuta_/status/2133531904125305338) — @sakisuta_ · `Seedance 2.5/Seedance Nano Banana/Seedance Midjourney V9` · 来源 `learnprompt`
+- [照片配原声自动做成咖啡店探店视频](https://x.com/DDJCXX/status/2136829088136364230) — @DDJCXX · `Seedance` · 来源 `learnprompt`
 
 ## 来源统计
 
 | 来源仓库 | 许可 | 完整提示词 | 仅链接 |
 |---|---|---:|---:|
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 1008 | 0 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 1011 | 0 |
 | [xianyu25](https://github.com/xianyu110/awesome-seedance-2.5) | MIT | 930 | 0 |
 | [beatapi](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) | MIT | 57 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-seedance-2.6-guides) | CC-BY-4.0 | 0 | 36 |

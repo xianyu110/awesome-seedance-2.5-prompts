@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.5-prompts",
  "model": "Seedance 2.5 / 2.5 Baseline",
- "updated_at": "2026-12-25",
- "count": 2031,
+ "updated_at": "2026-12-28",
+ "count": 2034,
  "sources": [
   {
    "id": "beatapi",
@@ -74,7 +74,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 1008,
+   "full": 1011,
    "link-only": 0
   },
   "xianyu25": {
@@ -68271,6 +68271,105 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/2679e992305e.jpg",
    "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "4618fe3903",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:b4c65691d0b03869",
+    "t:9997110ede770960",
+    "x:2136693904502325548"
+   ],
+   "mode": "full",
+   "prompt": "The Little Reindeer Who Lost His Way\n\nVideo Duration: Exactly 45 Seconds\nAspect Ratio: 16:9 Landscape\nAnimation Style: High-quality cinematic 3D animated movie\nTheme: Christmas Magic, Friendship, Kindness and Adventure\nLanguage: English dialogue with natural character voices.\n\nCharacter Design and Consistency\n\nMain Girl: A beautiful 8-year-old animated girl with big expressive brown eyes, long wavy brown hair, rosy cheeks, and a cheerful personality. She wears a bright blue winter coat with white fur edges, a white knitted scarf, matching gloves, and brown winter boots.\n\nBaby Reindeer: An adorable small brown baby reindeer with big shiny eyes, a tiny red nose, small antlers, soft fluffy fur, and a little red Christmas bell around its neck.\n\nSanta Claus: A friendly elderly man with a long white beard, round glasses, a traditional red Christmas suit, and a warm smiling face.\n\nKeep all characters visually identical throughout the entire video. Maintain consistent facial features, clothing, body proportions, and colors.\n\nScene 1: A Mysterious Sound in the Snow (0–7 Seconds)\n\nOpen with a beautiful cinematic aerial view of a magical snowy forest during Christmas Eve. Tall pine trees are covered with white snow, colorful lights decorate nearby wooden cottages, and snowflakes gently fall under the moonlight.\n\nA little girl wearing a blue winter coat walks through a snowy forest path, carrying a small glowing lantern.\n\nSuddenly, she hears a tiny sound coming from behind a snow-covered tree.\n\nGirl (curiously): \"Hello? Is somebody there?\"\n\nShe slowly turns toward the tree and notices two little eyes glowing in the darkness.\n\nScene 2: Meeting the Baby Reindeer (7–14 Seconds)\n\nThe camera moves closer to reveal an adorable baby reindeer sitting alone in the snow. It looks cold, frightened, and confused.\n\nThe girl gently kneels beside it and smiles.\n\nGirl (softly): \"Oh! You're all alone. Where is your family?\"\n\nBaby Reindeer (sadly): \"I lost my way. I can't find Santa!\"\n\nThe girl looks surprised and gently touches its head.\n\nGirl: \"Don't worry. I'll help you find him!\"\n\nScene 3: A Magical Journey Begins (14–22 Seconds)\n\nThe girl and baby reindeer begin walking together through the beautiful snowy forest.\n\nThey cross a tiny wooden bridge over a frozen river. Glowing Christmas lanterns hang from the trees. Small birds sit on snowy branches, and magical glowing butterflies fly around them.\n\nThe baby reindeer suddenly notices a trail of sparkling golden footprints in the snow.\n\nBaby Reindeer (excitedly): \"Look! These are Santa's magic footprints!\"\n\nGirl (happily): \"Then let's follow them!\"\n\nShow a smooth tracking shot as they follow the glowing trail.\n\nScene 4: The Christmas Miracle (22–30 Seconds)\n\nThey arrive at a magical clearing where a giant Christmas tree stands surrounded by beautiful snow-covered pine trees.\n\nSuddenly, the golden star on top of the tree begins glowing brightly.\n\nA magical golden beam rises into the sky, creating a beautiful sparkling Christmas signal.\n\nThe baby reindeer jumps with excitement.\n\nBaby Reindeer: \"That's Santa's Christmas signal!\"\n\nGirl (excitedly): \"He will find us now!\"\n\nThe camera slowly moves upward as magical golden particles spread across the night sky.\n\nScene 5: Santa Arrives (30–38 Seconds)\n\nA beautiful red sleigh appears in the sky, pulled by several flying reindeer.\n\nSanta Claus gently lands beside the Christmas tree.\n\nHe sees the baby reindeer and opens his arms happily.\n\nSanta Claus (joyfully): \"There you are, my little friend! I've been looking everywhere for you!\"\n\nBaby Reindeer (happily): \"Santa! I found my way back!\"\n\nSanta gently hugs the baby reindeer and turns toward the little girl.\n\nSanta Claus: \"Thank you for helping my little friend. You have a very kind heart!\"\n\nScene 6: The Best Christmas Gift (38–45 Seconds)\n\nSanta gives the little girl a beautiful glowing golden Christmas gift box.\n\nThe baby reindeer happily stands beside her and rings its little red bell.\n\nThe girl smiles and looks at Santa.\n\nGirl (happily): \"This is the best Christmas ever!\"\n\nSanta laughs warmly.\n\nShow a breathtaking final wide shot of Santa's sleigh flying into the starry sky while the little girl waves goodbye. Beautiful fireworks illuminate the snowy forest and magical Christmas lights glow everywhere.\n\nEnd with a heartwarming cinematic Christmas atmosphere.\n\nVoice and Dialogue Instructions\n\n- All spoken dialogue must be in natural English.\n- Use a sweet, expressive young female voice for the little girl.\n- Use a cute, gentle, slightly playful voice for the baby reindeer.\n- Use a warm, deep, friendly elderly male voice for Santa Claus.\n- Accurate lip synchronization with every spoken sentence.\n- Characters should move their mouths naturally while speaking.\n- Use clear pronunciation and emotionally expressive delivery.\n- Do not overlap different characters' dialogue.\n- Include natural pauses between conversations.\n- Background music must remain soft during dialogue so every word is clearly audible.\n\nVisual Quality and Animation\n\nPremium cinematic 3D animated movie quality, adorable character designs, expressive eyes, detailed fluffy fur, realistic snow particles, beautiful winter lighting, magical glowing effects, smooth character movements, natural facial expressions, cinematic camera angles, and seamless scene transitions.\n\nAudio\n\nMagical Christmas orchestral background music, soft sleigh bells, gentle snowfall ambience, forest sounds, character voices, and emotional sound effects.\n\nNegative Instructions\n\nNo character redesign, no changing outfits, no distorted faces, no unnatural mouth movements, no incorrect lip sync, no extra limbs, no blurry backgrounds, no subtitles, no captions, no watermark, and no logos.\n\nFinal Output: Exactly 45 seconds, 16:9 landscape, high-quality 3D animated Christmas short film with English dialogue and accurate lip synchronization.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ItsAnayaNoor",
+    "url": null
+   },
+   "title": "雪夜女孩帮迷路小驯鹿找到圣诞老人",
+   "title_zh": "雪夜女孩帮迷路小驯鹿找到圣诞老人",
+   "title_en": null,
+   "original_url": "https://x.com/ItsAnayaNoor/status/2136693904502325548",
+   "video_url": "https://media.goodcase.ai/cases/5511e020f22b.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/3df4cc7fc7c2.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/3df4cc7fc7c2.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "8f73c01e9b",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:7afc9c01de7e9d2e",
+    "t:7afe219a15c2a271",
+    "x:2136829088136364230"
+   ],
+   "mode": "full",
+   "prompt": "普通人靠 AI 变现最快的路子，是把视频模型套个壳卖给实体老板。\n\n抖音“疯狂搞 AI 的 Eli”才起号 16 天、发了 26 条，目前 1.0 万粉、2.6 万赞。平时大多只有几十赞，全靠下面这条咖啡店演示起飞，跑出 2.1 万赞、3.0 万收藏转发和 3,599 条评论。\n\n他全程根本没拍探店视频，只是去店里随手拍 5 张照、传 11 秒自己的声音，丢进自己搓的智能体里。不用打字写提示词，一路点下一步自动出分镜脚本，底层调 Seedance 直接生成 15 秒本人出镜加原声的探店片。评论区全是餐饮、家纺、装修和律所老板刷屏问怎么买。\n\n变现直接吃三层：前端收 399 元智能体门槛，后端按条扣积分吃差价，他说单条不到一根沙县鸡腿；再把老板全导进简介微信，承接线下课和门店代做。",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@DDJCXX",
+    "url": null
+   },
+   "title": "照片配原声自动做成咖啡店探店视频",
+   "title_zh": "照片配原声自动做成咖啡店探店视频",
+   "title_en": null,
+   "original_url": "https://x.com/DDJCXX/status/2136829088136364230",
+   "video_url": "https://media.goodcase.ai/cases/7e76c1019671.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/9007d13cec2f.jpg",
+   "model": "Seedance",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/9007d13cec2f.jpg",
+   "category": "音乐 / MV",
+   "also_in": []
+  },
+  {
+   "id": "c421e4805e",
+   "added_at": "2026-12-28",
+   "keys": [
+    "fp:83f9ebce4a9e65ed",
+    "t:1dd1fab59960404f",
+    "x:2136733459309609158"
+   ],
+   "mode": "full",
+   "prompt": "Create a photorealistic, cinematic Christmas comedy video set inside a beautifully decorated school classroom. Feature three young adult students wearing elegant navy-blue school uniforms with gold trim. Maintain consistent facial features, hairstyles, and outfits throughout the entire video.\n\nScene 1 – The Christmas Surprise:\nInside a sunlit classroom decorated with a beautiful Christmas tree, a young man stands holding a large plate covered with whipped cream. A girl with a short pink bob hairstyle secretly signals her friend with a finger on her lips. The second girl, with long black hair tied in a ponytail, stands nearby. Show close-up shots of their playful expressions and the cream-covered pie.\n\nScene 2 – The Unexpected Prank:\nThe girls trick the young man into standing in the perfect position. The pink-haired girl suddenly pushes the whipped-cream pie toward his face, covering it completely. Show the cream splashing naturally, his shocked reaction, and the girls trying not to laugh. Use dynamic camera angles and realistic facial expressions.\n\nScene 3 – The Sneaky Trap:\nWhile the young man is distracted, the girls secretly place a small red ball behind his foot and attach a thin string to a nearby Christmas tree. He accidentally steps on the ball and loses his balance, then sits on a rolling office chair. The chair starts rolling backward across the classroom as the string pulls him toward the Christmas tree. Show his confused and hilarious reactions.\n\nScene 4 – The Christmas Finale:\nThe young man ends up sitting in front of the Christmas tree, tangled in glowing golden fairy lights. His face is still covered in whipped cream. The two girls stand on either side of him, smiling and laughing at their successful prank. End with a cinematic wide shot of the three students and the sparkling Christmas tree.\n\nVisual Style:\n\n- Photorealistic cinematic quality, vertical 9:16, 4K.\n- Warm natural daylight with beautiful Christmas decorations.\n- Smooth camera movements and creative close-up shots.\n- Realistic body movements, physics, and whipped-cream effects.\n- Expressive facial reactions and natural comedic timing.\n- Consistent character identity and clothing across all scenes.\n- Festive, playful, lighthearted Christmas atmosphere.\n\nNegative Prompt: No distorted faces, no extra fingers or limbs, no character inconsistencies, no unnatural body movements, no floating objects, no blurry frames, no unwanted text, no subtitles, no watermark.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@alizagori1",
+    "url": null
+   },
+   "title": "圣诞教室奶油整蛊后缠进彩灯",
+   "title_zh": "圣诞教室奶油整蛊后缠进彩灯",
+   "title_en": null,
+   "original_url": "https://x.com/alizagori1/status/2136733459309609158",
+   "video_url": "https://media.goodcase.ai/cases/e1a49fa4469e.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/9d9b9eb6814b.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/9d9b9eb6814b.jpg",
+   "category": "动作 / 武打",
    "also_in": []
   }
  ]
