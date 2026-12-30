@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.5 / 2.5 Baseline）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **2034** 条案例，最后同步：**2026-12-28**。结构化数据见 `data/cases.json`。
+> 共 **2036** 条案例，最后同步：**2026-12-30**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -1119,7 +1119,7 @@
 - [十人偶像演唱会](https://x.com/WORLDCOINPEPE/status/2083199858928955627) — WORLDCOINPEPE · `Seedance 2.5` · 来源 `xianyu25`
 - [视觉特效 1](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/16-9/169-1.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
 
-### 电影 / 剧情（871）
+### 电影 / 剧情（873）
 
 - [日本映画『グレート・フラッド』のメイキング映像がついに一般公開されました。このようなシーンがどのように作られているのかがわかります。 But Here'S Th](https://x.com/mrdejie/status/2086264600304243069) — mrdejie · `Seedance 2.5` · 来源 `xianyu25`
 - [Seedance 2.5 Philippines: I Made A Coffee Commercial](https://x.com/PinoyAIFilms11/status/2086274886067237222) — PinoyAIFilms11 · `Seedance 2.5` · 来源 `xianyu25`
@@ -1992,6 +1992,8 @@
 - [东亚年轻女性面部特写与自然眼神](https://x.com/ImaStudio_ai/status/2135211887034056990) — @ImaStudio_ai · `Seedance 2.5/Seedance Nano Banana/Seedance Midjourney V9` · 来源 `learnprompt`
 - [米色西装女子在现代机场口播旅行](https://x.com/haroontechx/status/2135375586201838043) — @haroontechx · `Seedance 2.5` · 来源 `learnprompt`
 - [雪夜女孩帮迷路小驯鹿找到圣诞老人](https://x.com/ItsAnayaNoor/status/2136693904502325548) — @ItsAnayaNoor · `Seedance 2.5` · 来源 `learnprompt`
+- [雨夜伦敦，老伞贩赠出最后一把伞](https://x.com/0xDripz/status/2137470861812940858) — @0xDripz · `Seedance 2.5` · 来源 `learnprompt`
+- [女学生从教室走到海边铁道的一天](https://x.com/ItsAnayaNoor/status/2137412596412097017) — @ItsAnayaNoor · `Seedance 2.5` · 来源 `learnprompt`
 
 ### 角色 / 一致性（32）
 
@@ -2070,7 +2072,7 @@
 
 | 来源仓库 | 许可 | 完整提示词 | 仅链接 |
 |---|---|---:|---:|
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 1011 | 0 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 1013 | 0 |
 | [xianyu25](https://github.com/xianyu110/awesome-seedance-2.5) | MIT | 930 | 0 |
 | [beatapi](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) | MIT | 57 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-seedance-2.6-guides) | CC-BY-4.0 | 0 | 36 |

@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.5-prompts",
  "model": "Seedance 2.5 / 2.5 Baseline",
- "updated_at": "2026-12-28",
- "count": 2034,
+ "updated_at": "2026-12-30",
+ "count": 2036,
  "sources": [
   {
    "id": "beatapi",
@@ -74,7 +74,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 1011,
+   "full": 1013,
    "link-only": 0
   },
   "xianyu25": {
@@ -68370,6 +68370,72 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/9d9b9eb6814b.jpg",
    "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "0e3599efa2",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:5deb89651cbc641c",
+    "t:a4970d6b1dc5e683",
+    "x:2137470861812940858"
+   ],
+   "mode": "full",
+   "prompt": "#ElevenCreativeCPP #mcp\n\nAn old man gave away his last umbrella. Years later, it found its way back into the rain. ☔\n\nI made this short inside ONE Claude chat, using the @ElevenCreative MCP.\n\nHow it worked 👇\n\n💬 The story\nA London umbrella seller gives his last umbrella to a soaked young woman, with a note inside: \"Good luck.\" Years later, she passes it on.\n\n🧠 The smart part\nBefore generating anything, Claude compared 8 options through the MCP:\n→ Seedance 2.5 vs 2.6 vs 2.6 Flash\n→ 15s vs 30s\n→ 720p vs 1080p\nPrice checks were free, so it picked the best value before spending a single credit.\n\n🎬 The final settings\n→ Seedance 2.6 Flash\n→ 16:9 | 15s | 720p\n→ Native audio ON (rain, buses, piano)\n→ Text prompt only\n→ 9,231 credits, one generation, zero retries\n\n🔧 MCP tools used\nget_model_schema → get_model_guide → account_get_usage → generate_video (price checks) → generate_video → account_get_usage\n\nKindness is the only thing that grows when you give it away. Pass it on.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@0xDripz",
+    "url": null
+   },
+   "title": "雨夜伦敦，老伞贩赠出最后一把伞",
+   "title_zh": "雨夜伦敦，老伞贩赠出最后一把伞",
+   "title_en": null,
+   "original_url": "https://x.com/0xDripz/status/2137470861812940858",
+   "video_url": "https://media.goodcase.ai/cases/de0b65bd1ad3.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/094f0369675f.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/094f0369675f.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "526a33c593",
+   "added_at": "2026-12-30",
+   "keys": [
+    "fp:def2a50ec7cb7898",
+    "t:7296c51544c5d0f6",
+    "x:2137412596412097017"
+   ],
+   "mode": "full",
+   "prompt": "Create a 30-second ultra-realistic cinematic smartphone vlog featuring a cheerful young Japanese female student spending a peaceful day at her school and exploring a beautiful seaside neighborhood. Use a natural first-person selfie camera perspective mixed with smooth handheld cinematic shots, realistic movements, and authentic everyday moments. The video begins inside a quiet Japanese classroom, where the girl wearing a blue school shirt and a soft cream cardigan smiles at the camera and introduces her school day. Show a detailed classroom environment with wooden desks, chairs, large windows, a green chalkboard, and beautiful natural sunlight entering through the windows. She walks around the classroom, sits at her desk, opens her notebook, studies for a moment, and gently brushes her hair while enjoying the peaceful atmosphere. Next, show her taking a short break, picking up a bottled drink from her desk, opening it, and taking a refreshing sip while looking outside the classroom window. Transition smoothly to an outdoor scene where she leaves the school building carrying a large white tote bag. Capture her walking along a beautiful Japanese residential street surrounded by traditional houses, green trees, clean sidewalks, and soft afternoon sunlight. She occasionally turns toward the camera, smiles warmly, and records herself while walking. The journey continues toward a breathtaking seaside railway path, featuring railway tracks running alongside the sparkling blue ocean, beautiful coastal scenery, and a peaceful neighborhood atmosphere. Show her enjoying the ocean breeze, looking toward the sea, and capturing a selfie with a happy natural expression. In the final scene, a local Japanese train approaches and passes along the railway tracks beside the ocean while she watches with excitement and smiles at the camera. Maintain perfect character consistency, realistic Japanese environments, natural facial expressions, authentic human movements, detailed clothing textures, beautiful daylight, realistic skin details, and smooth camera transitions throughout the entire video. Use ambient classroom sounds, gentle outdoor wind, birds, footsteps, and authentic passing train sounds with soft relaxing background music. The overall atmosphere should feel like a genuine personal smartphone vlog capturing beautiful everyday Japanese student life. No artificial animation, no exaggerated expressions, no logos, no watermarks, and no unnecessary on-screen text.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ItsAnayaNoor",
+    "url": null
+   },
+   "title": "女学生从教室走到海边铁道的一天",
+   "title_zh": "女学生从教室走到海边铁道的一天",
+   "title_en": null,
+   "original_url": "https://x.com/ItsAnayaNoor/status/2137412596412097017",
+   "video_url": "https://media.goodcase.ai/cases/f9c6d1f7387f.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/90649032d714.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/90649032d714.jpg",
+   "category": "电影 / 剧情",
    "also_in": []
   }
  ]
