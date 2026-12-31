@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.5 / 2.5 Baseline）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **2036** 条案例，最后同步：**2026-12-30**。结构化数据见 `data/cases.json`。
+> 共 **2037** 条案例，最后同步：**2026-12-31**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -58,7 +58,7 @@
 - [可控编辑 2 输出](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group2/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
 - [可控编辑 1 输出](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group1/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
 
-### 动作 / 武打（927）
+### 动作 / 武打（928）
 
 - [奇幻宫殿爱情剧](https://x.com/Just_sharon7/status/2083122179693232612) — @Just_sharon7 · `Seedance 2.5 Baseline` · 来源 `beatapi`
 - [吉卜力风格森林烹饪动画](https://x.com/AIReelofficial/status/2079531584869548309) — @AIReelofficial · `Seedance 2.5` · 来源 `learnprompt`
@@ -987,6 +987,7 @@
 - [Seedance 2.5 韩式丧尸空难 30 秒](https://x.com/doctorwasif/status/2123282204507926713) — @doctorwasif · `Seedance 2.5` · 来源 `learnprompt`
 - [逃婚新娘在车内撞见同样逃婚的新郎](https://x.com/Just_sharon7/status/2135782830781182030) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
 - [圣诞教室奶油整蛊后缠进彩灯](https://x.com/alizagori1/status/2136733459309609158) — @alizagori1 · `Seedance 2.5` · 来源 `learnprompt`
+- [校园食堂里的酱料恶作剧与奶油反击](https://x.com/MalikAi883/status/2137480563514859662) — @MalikAi883 · `Seedance 2.5` · 来源 `learnprompt`
 
 ### 动漫 / 风格化（7）
 
@@ -2072,7 +2073,7 @@
 
 | 来源仓库 | 许可 | 完整提示词 | 仅链接 |
 |---|---|---:|---:|
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 1013 | 0 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 1014 | 0 |
 | [xianyu25](https://github.com/xianyu110/awesome-seedance-2.5) | MIT | 930 | 0 |
 | [beatapi](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) | MIT | 57 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-seedance-2.6-guides) | CC-BY-4.0 | 0 | 36 |

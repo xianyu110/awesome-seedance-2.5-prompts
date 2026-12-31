@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.5-prompts",
  "model": "Seedance 2.5 / 2.5 Baseline",
- "updated_at": "2026-12-30",
- "count": 2036,
+ "updated_at": "2026-12-31",
+ "count": 2037,
  "sources": [
   {
    "id": "beatapi",
@@ -74,7 +74,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 1013,
+   "full": 1014,
    "link-only": 0
   },
   "xianyu25": {
@@ -68436,6 +68436,39 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/90649032d714.jpg",
    "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "773f2d09ba",
+   "added_at": "2026-12-31",
+   "keys": [
+    "fp:aad68ba5f4ec3786",
+    "t:9735890f2ebfebd4",
+    "x:2137480563514859662"
+   ],
+   "mode": "full",
+   "prompt": "Scene Description:\n\nA bright, spacious Korean school cafeteria filled with students sitting at long tables. A young schoolgirl with black hair tied in a ponytail wears a white sailor-style school uniform with navy collar and red ribbon. Another group of girls wearing dark navy blazers secretly plans a messy food prank involving yellow sauce and a pink dessert.\n\nScene-by-Scene Sequence:\n\nScene 1 (0–6 seconds): Peaceful Lunch\n\nShow a young schoolgirl sitting alone at a cafeteria table, enjoying her meal. She wears a white and navy school uniform and has a neatly tied ponytail. Students eat and chat in the background.\n\nScene 2 (6–12 seconds): The Secret Prank\n\nThree schoolgirls in navy blazers sit together behind a cafeteria table. They secretly pour bright yellow sauce onto the floor beneath the table. Show their mischievous expressions and the sauce spreading across the shiny floor.\n\nScene 3 (12–18 seconds): The Accident\n\nA schoolgirl wearing a dark blazer walks through the cafeteria and slips on the yellow sauce. She falls onto the floor in a dramatic but comedic moment. Other students turn around in surprise.\n\nScene 4 (18–24 seconds): Another Surprise\n\nReturn to the ponytailed girl peacefully eating at her table. A girl in a navy blazer approaches from behind, carrying a large pink dessert bowl. She places it near the seated girl's head.\n\nScene 5 (24–30 seconds): The Messy Prank\n\nThe pink dessert is suddenly pushed onto the girl's head and face. Show a close-up of her shocked expression as cream covers her hair, face and uniform. The other girls react with laughter.\n\nScene 6 (30–36 seconds): Revenge Begins\n\nTwo girls stand together, one covered in cream. They look toward the pranksters with determined expressions. Show them preparing a surprise while the cafeteria students watch.\n\nScene 7 (36–40 seconds): Dessert Explosion\n\nA girl suddenly throws a large amount of yellow and white cream into the air. Show the dessert flying dramatically above the cafeteria tables in slow motion as the girls react.\n\nScene 8 (40–44 seconds): The Final Bite\n\nCut back to the original ponytailed schoolgirl sitting peacefully at the cafeteria table. She takes a bite of her dessert as if nothing happened. End with a close-up of her enjoying the food.\n\nVisual Quality:\n\nPhotorealistic Korean characters, consistent faces and school uniforms, realistic cafeteria environment, detailed food and cream textures, believable slipping movements, expressive reactions, cinematic slow motion, smooth transitions and professional comedy-film color grading.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@MalikAi883",
+    "url": null
+   },
+   "title": "校园食堂里的酱料恶作剧与奶油反击",
+   "title_zh": "校园食堂里的酱料恶作剧与奶油反击",
+   "title_en": null,
+   "original_url": "https://x.com/MalikAi883/status/2137480563514859662",
+   "video_url": "https://media.goodcase.ai/cases/169ee3907993.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/b61c7b31aeeb.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/b61c7b31aeeb.jpg",
+   "category": "动作 / 武打",
    "also_in": []
   }
  ]
