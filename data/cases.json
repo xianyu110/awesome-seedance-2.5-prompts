@@ -1,8 +1,8 @@
 {
  "name": "awesome-seedance-2.5-prompts",
  "model": "Seedance 2.5 / 2.5 Baseline",
- "updated_at": "2026-12-31",
- "count": 2037,
+ "updated_at": "2027-01-02",
+ "count": 2043,
  "sources": [
   {
    "id": "beatapi",
@@ -74,7 +74,7 @@
    "link-only": 0
   },
   "learnprompt": {
-   "full": 1014,
+   "full": 1020,
    "link-only": 0
   },
   "xianyu25": {
@@ -68469,6 +68469,204 @@
    "ratio": null,
    "image": "https://media.goodcase.ai/cases/b61c7b31aeeb.jpg",
    "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "10a72f4437",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:7615153d48cdf0dc",
+    "t:f9d9a58e504ce8a8",
+    "x:2138352253518151991"
+   ],
+   "mode": "full",
+   "prompt": "A group of Japanese schoolgirls wearing navy school blazers, white shirts, striped ties and pleated skirts are involved in a hilarious series of water and paint pranks. The story takes place around a school courtyard, outdoor benches and a beautiful green garden.\n\nScene-by-Scene Sequence:\n\nScene 1 (0–6 seconds): The Red Bucket Prank\n\nThree schoolgirls stand together in the school courtyard holding red buckets. Another girl in a white sailor-style uniform walks ahead. One bucket is tipped over, spilling bright red liquid across the concrete floor.\n\nScene 2 (6–12 seconds): The Pink Paint Surprise\n\nThree girls gather around a large red bucket and prepare another prank. Suddenly, bright pink liquid splashes over three schoolgirls standing together. Their faces and uniforms become covered in pink paint as they react with shock.\n\nScene 3 (12–18 seconds): The Yellow Bench Prank\n\nIn a peaceful garden, three girls carry a large yellow container and pour thick yellow paint onto a wooden park bench. Show the paint spreading across the seat and dripping down the wooden slats.\n\nScene 4 (18–23 seconds): The Unexpected Victim\n\nA schoolgirl in a white sailor uniform approaches the bench carrying books. She sits down without noticing the yellow paint. Show the paint covering the back of her navy uniform as she reacts in surprise.\n\nScene 5 (23–28 seconds): A Friendly Surprise\n\nAnother girl approaches carrying a red drink can. She smiles and offers it to the schoolgirl sitting on the bench. Show their friendly interaction and natural expressions.\n\nScene 6 (28–33 seconds): The Water Splash\n\nThe girls open a drink container and suddenly water sprays toward one girl's face. Show the surprised reaction and water droplets flying in the sunlight.\n\nScene 7 (33–39 seconds): The Final Revenge\n\nThree schoolgirls stand behind green bushes holding a large orange water balloon connected to a garden hose. They spray water toward the girls standing nearby. End with all three girls lying on the grass, covered in colorful paint and surrounded by orange balloons and a green garden hose.\n\nVisual Quality:\n\nPhotorealistic Japanese schoolgirls, consistent faces and hairstyles, detailed navy school uniforms, realistic paint and water splashes, natural outdoor lighting, beautiful garden scenery, expressive reactions, cinematic slow motion, smooth transitions and professional comedy-film color grading.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@MrAbviews",
+    "url": null
+   },
+   "title": "校服女生庭院颜料泼水整蛊",
+   "title_zh": "校服女生庭院颜料泼水整蛊",
+   "title_en": null,
+   "original_url": "https://x.com/MrAbviews/status/2138352253518151991",
+   "video_url": "https://media.goodcase.ai/cases/605e5c50ea63.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/55d13357ffaa.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/55d13357ffaa.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "11913012a1",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:c7dc0d200823fed2",
+    "t:3980bdef2252bcf6",
+    "x:2138145665750274234"
+   ],
+   "mode": "full",
+   "prompt": "Create an ultra-realistic cinematic winter fashion film featuring a beautiful young woman walking alone through a vast snowy landscape. She wears an elegant oversized black winter coat with a cozy black scarf, and has long, naturally flowing black hair.\n\nSoft snowflakes gently fall around her as the cold winter breeze moves her hair naturally. Begin with a wide cinematic side shot of her walking through the snow-covered field. Slowly transition into beautiful close-up portraits as she turns toward the camera with a gentle, natural smile.\n\nCapture delicate facial expressions, dreamy eye contact, subtle head movements, and peaceful emotional moments. She occasionally looks down and smiles softly before looking back toward the camera.\n\nEnd with a wide rear shot of her slowly walking away into the endless snowy landscape.\n\nVisual style: Korean winter cinematic aesthetic, soft blue-gray color grading, dreamy atmosphere, natural overcast lighting, shallow depth of field, realistic snowfall, 85mm portrait lens, smooth camera movements, professional fashion cinematography, photorealistic 4K quality.\n\nMaintain consistent facial identity, natural skin texture, realistic hair physics, and elegant movements throughout. No face distortion, no flickering, no sudden scene changes, no artificial expressions.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@ZyrenaNoor",
+    "url": null
+   },
+   "title": "黑大衣少女独行茫茫雪原",
+   "title_zh": "黑大衣少女独行茫茫雪原",
+   "title_en": null,
+   "original_url": "https://x.com/ZyrenaNoor/status/2138145665750274234",
+   "video_url": "https://media.goodcase.ai/cases/b0ef221d283f.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/3ec2232afd31.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/3ec2232afd31.jpg",
+   "category": "电影 / 剧情",
+   "also_in": []
+  },
+  {
+   "id": "267954f64b",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:91a56e30e2dd1f85",
+    "t:05186773c13097d7",
+    "x:2138586472790077468"
+   ],
+   "mode": "full",
+   "prompt": "A beautiful park surrounded by green trees and a walking path. A group of Korean schoolgirls wear matching black school uniforms with white shirts, red ties and pleated skirts. One girl has a red hair accessory and carries a bright yellow bucket. A mysterious stranger dressed entirely in traditional black clothing and wearing a wide black hat appears in the park.\n\nScene-by-Scene Sequence:\n\nScene 1 (0–6 seconds): The Yellow Bucket\n\nShow three schoolgirls standing together on a park pathway. One girl with a red hair accessory walks toward them carrying a large yellow bucket. The girls look at her with curious expressions.\n\nScene 2 (6–12 seconds): The Unexpected Splash\n\nOne schoolgirl suddenly throws yellow liquid from the bucket toward another girl wearing a black uniform and red tie. Show the liquid flying through the air in dramatic slow motion. The targeted girl reacts with shock.\n\nScene 3 (12–18 seconds): The Girls' Reaction\n\nShow the girls moving around the park pathway, laughing and reacting to the prank. One girl wearing a red backpack walks toward the others. The scene briefly shifts into a black-and-white cinematic effect while the red backpack and yellow bucket remain brightly colored.\n\nScene 4 (18–23 seconds): The Mysterious Stranger\n\nA mysterious man wearing a traditional black robe and wide black Korean hat appears on the pathway. His face is hidden in shadow. Show a dramatic close-up as he stands silently among the trees.\n\nScene 5 (23–29 seconds): The Water Attack\n\nCut to two men in dark business suits holding a powerful water hose. They aim the water toward the schoolgirls and spray a huge stream across the park. Water droplets fly everywhere as everyone reacts.\n\nScene 6 (29–35 seconds): The Water Fight\n\nThe men continue spraying water while the girls run and react in surprise. Show the mysterious black-clothed stranger standing in the background as the water fight continues. Use dynamic camera movement and slow-motion water splashes.\n\nScene 7 (35–40 seconds): The Final Chaos\n\nShow the schoolgirls and men caught in the massive water spray. The mysterious stranger remains visible in the background, creating a funny and unexpected ending. Finish with a wide cinematic shot of the park and the chaotic water fight.\n\nVisual Quality:\n\nPhotorealistic Korean characters, consistent faces and outfits, detailed black school uniforms, bright yellow bucket, realistic water physics, cinematic black-and-white selective color effects, mysterious atmosphere, smooth camera movement, dramatic slow motion and professional comedy-film color grading.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@MalikAi883",
+    "url": null
+   },
+   "title": "校服少女黄桶恶作剧演变成公园水战",
+   "title_zh": "校服少女黄桶恶作剧演变成公园水战",
+   "title_en": null,
+   "original_url": "https://x.com/MalikAi883/status/2138586472790077468",
+   "video_url": "https://media.goodcase.ai/cases/b703eb81283c.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/de118c79ae18.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/de118c79ae18.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "3624b66029",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:d9aa7af4f88ab54e",
+    "t:ec19226a0252e00f",
+    "x:2138591070527398150"
+   ],
+   "mode": "full",
+   "prompt": "Create a photorealistic cinematic fantasy-comedy video set inside a bright school cafeteria with long tables, trays of food, and watching students. Feature a cool young East Asian girl with dark purple-streaked hair, glowing purple LED headphones, a star hairclip, a white fitted top with a purple star, a black pleated mini skirt, and lace-up knee socks, facing three school bullies in dark navy blazers, ties, and grey trousers. Keep their faces, hairstyles, outfits, and purple energy powers consistent throughout the video.\n\nScene 1 – The Entrance & Line:\n\nAmidst flying debris, cracked floor tiles, and purple smoke bursting from a shattered wall, the girl stands calmly beside her lunch tray. She raises one finger with the subtitle \"I wasn't finished eating.\" as a giant fuzzy purple hand blocks a charging bully.\n\nScene 2 – Telekinetic Chaos:\n\nStretching purple energy bands and giant purple hands launch the bullies across the cafeteria—one flips upside down into a yellow mop bucket, metal trays and furniture fly around, and a bully gets poked straight on the head from above while food and trash cans scatter.\n\nScene 3 – The Tray Face-Print:\n\nA blonde bully smirks holding a metal cafeteria tray, only for a giant purple fist to punch straight through it, leaving his face imprinted in the bent metal as the bullies crash onto the floor amidst spilled food.\n\nScene 4 – Pantsed & Defeated:\n\nWalking forward with glowing purple headphones, the girl uses a purple elastic band to pull down the bullies' outer trousers—revealing bright blue, pink, and orange patterned boxers—before tying her hair back. The three bullies collapse in a tangled heap on the floor while classmates clap and cheer.\n\nVisual Style:\n\n- Photorealistic cinematic quality in vertical 9:16.\n- 4K visual detail.\n- Crisp daylight cafeteria lighting with glowing purple VFX and smoke.\n- Fast-paced camera transitions, dynamic slow-motion impacts, and exaggerated comedic reactions.\n- Consistent character appearance and VFX continuity throughout.\n- Fun, chaotic superhero-comedy atmosphere.\n\nNegative Prompt: No distorted faces, extra fingers, inconsistent characters, unnatural movements, floating objects, blurry frames, unwanted watermarks.",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@Anayaa026",
+    "url": null
+   },
+   "title": "紫光耳机少女在食堂教训校霸",
+   "title_zh": "紫光耳机少女在食堂教训校霸",
+   "title_en": null,
+   "original_url": "https://x.com/Anayaa026/status/2138591070527398150",
+   "video_url": "https://media.goodcase.ai/cases/fac8e44169c2.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/541750fb7c19.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/541750fb7c19.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "3df82b2d9d",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:1696f40f9c67416a",
+    "t:1f62ad71306bf55d",
+    "x:2073076344582234357"
+   ],
+   "mode": "full",
+   "prompt": "主要角色：年轻韩国女性，二十五岁左右，精致的自然日常妆容，戴着宽檐米色草帽（帽檐有深棕色宽条纹），穿着浅绿色露肩交叉褶皱连衣裙，戴珍珠耳环和细金手链，深棕色长发在草帽下自然垂落或轻盘，温暖而亲切的个性。在整个视频中保持一致的身份、服装、发型和外貌。逼真的皮肤纹理，淡妆。\n地点：明媚的午后时分，真实的东bourne网球锦标赛观众席。绿色的草地球场在前景，木质与塑料座椅，背景中有其他穿着浅色西装和夏日休闲服装的观众。强烈的自然阳光从上方照射，偶尔云层移动带来光影和曝光变化，温暖而轻松的体育赛事氛围。焦点始终在她的自然反应与个人时刻上。\n视觉风格：超现实主义纪录片真实感。真实的即兴行为。自然的肢体语言。无剧本的日常生活片段感。强烈的环境真实性。丰富的现实世界细节和可信的人类动作。\n摄像风格：2000年代初消费级DV摄像机的美学。朋友随意记录日常生活瞬间。强烈的手持抖动，不完美的构图，频繁的自动对焦搜索，镜头呼吸，在阳光和阴影间移动时的曝光波动，偶尔的运动模糊，轻微的滚动快门，中等数字压缩伪影，褪色的色彩，柔和的对比度，轻微的传感器噪点。没有稳定。没有电影化的摄像机移动。没有现代色彩分级。\n00:00–00:02\n她在观众席绿色座椅上，右手轻扶草帽帽檐，微笑地看着前方球场方向。一阵微风吹动帽檐边缘和发丝。她自然地微笑，而摄像机努力保持焦点在她的脸上，手持明显抖动。\n00:02–00:04\n摄像机从侧面跟随她，她微微侧身观看比赛，注意到精彩瞬间，表情生动。构图偏离中心，因为操作者试图跟上她的反应。自动对焦反复在她的脸部和远处的球场之间切换。\n00:04–00:06\n近距离捕捉她温暖的笑容，她似乎被场上的一个好球逗乐，肩膀轻颤。阳光透过草帽在她脸上投下移动的柔和阴影。镜头有自然的呼吸和轻微曝光波动。\n00:06–00:08\n稍宽的构图，她舒适地坐在座位上，身体放松，左手放在腿上，继续观察比赛。偶尔用手拨弄耳边头发或调整裙摆。手持镜头带有自然的漂移，云层移动时光线发生变化。\n00:08–00:10\n侧脸近距离轮廓。她注意到摄像机（朋友），转过身来，露出真诚温暖的微笑，轻轻举手致意或调整帽子。摄像机稍晚捕捉到这一刻，然后自然结束录制。\n音频：仅自然环境音——轻柔的风声、远处网球拍击球的清脆声、观众席微弱的低语和偶尔掌声、座椅轻微的吱嘎声、草地或周围旗帜的沙沙声。细微的赛事氛围。没有音乐。没有音效设计。没有旁白。\n目标：捕捉真实的网球赛事观众的温暖生活片段，仿佛一段被遗忘的2000年代初家庭录像——即兴、不完美、真实、温暖且极具说服力。",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@AYi_AInotes",
+    "url": null
+   },
+   "title": "逼真网球观众 DV 风格视频",
+   "title_zh": "逼真网球观众 DV 风格视频",
+   "title_en": null,
+   "original_url": "https://x.com/AYi_AInotes/status/2073076344582234357",
+   "video_url": "https://media.goodcase.ai/cases/99438d43f07c.mp4",
+   "poster_url": "https://media.goodcase.ai/cases/3d79b248600a.jpg",
+   "model": "Seedance 2.5",
+   "duration": null,
+   "ratio": null,
+   "image": "https://media.goodcase.ai/cases/3d79b248600a.jpg",
+   "category": "动作 / 武打",
+   "also_in": []
+  },
+  {
+   "id": "441fcc0e39",
+   "added_at": "2027-01-02",
+   "keys": [
+    "fp:65db4769d48a44e3",
+    "t:ffe3ff7c972c9dc0",
+    "x:2138223571512205690"
+   ],
+   "mode": "full",
+   "prompt": "「根据我上传的春联商品参考图，严格保留春联的文字、字体、颜色、尺寸及排版，将背景更换为充满春节氛围的传统中式庭院，搭配红灯笼、暖色自然光、梅花和喜庆装饰。春联位于画面中央，文字清晰醒目，具有浓厚的春节气息，9:16竖屏构图，不添加额外文字，不改变商品实际外观。」\n\n同一个商品，换10个不同背景，就能做出10套不同的视频素材。\n\n第三步：利用AI把图片变成短视频。\n\n直接把图片上传给豆包，让它生成一段7秒左右的视频。\n\n当然，也可以使用即梦、Seedance等视频生成工具。\n\n提示词：\n\n「保持画面中央的春联及所有文字完全不变，镜头缓慢向前推进，背景灯笼随微风轻轻摇晃，远处烟花缓慢绽放，营造喜庆祥和的春节氛围。画面稳定，不改变春联字体、文字和位置，9:16竖屏，7秒。」\n\n其实这种视频甚至不需要使用AI视频模型。\n\n直接在剪映里面给静态图片加一个缓慢放大的关键帧，搭配一些飘雪、烟花和光影特效，就能做出类似效果，而且成本更低。\n\n第四步：利用GPT批量生成带货文案。\n\n这个赛道可以根据不同家庭的需求，设计不同主题的祝福文案。\n\n比如：\n\n家里有孩子的，主打学业进步、金榜题名。\n\n家里做生意的，主打生意兴隆、财源广进。\n\n给父母买的，主打身体健康、平安喜乐。\n\n刚搬新家的，主打乔迁之喜、家和万事兴。\n\n直接给GPT一段万能提示词：\n\n「请围绕传统春节春联，为我生成30条适合视频号中老年受众观看的短视频带货文案。分别针对家有学生、退休老人、经商家庭、新婚夫妻、乔迁新居等不同人群，突出春联的传统文化寓意和新年祝福。语言简单亲切，每条30至60字，适合直接配音，不使用恐吓、迷信功效承诺或虚假宣传。」\n\n然后把文案和视频导入剪映，添加AI配音、大字号字幕，再配上一段喜庆的背景音乐。\n\n发布时标注AI生成内容，挂上对应的商品链接。\n\n第五步：利用GitHub开源项目，进一步实现批量出片。\n\n如果想长期做这个赛道，还可以研究一个可以商用的GitHub开源项目：\n\nMoviePy。\n\n采用MIT开源协议，是一个Python视频自动化处理工具，可以用来实现：\n\n静态图片转视频。\n图片缓慢缩放和移动。\n自动添加标题和字幕。\n合成配音和背景音乐。\n批量生成9:16竖屏视频。\n\nGitHub：\n\nhttps://t.co/chXErwOczC\n\n直接把这个项目链接交给Codex，让它帮你搭建一个简单的年货带货视频批量生成工具。\n\n以后只需要准备好商品图片、背景素材和配音文件，就能按照固定模板批量生成视频。\n\n甚至可以按照不同商品、不同人群、不同祝福主题，持续测试视频的播放量和商品转化率。\n\n而且这个玩法根本不局限于春节春联！\n\n春节卖对联、红包、年货。\n\n元宵节卖灯笼、节日装饰。\n\n端午节卖香囊、粽子礼盒。\n\n中秋节卖月饼、茶叶礼盒。\n\n平时还可以围绕中老年群体的兴趣，研究传统文创、中式茶具、园艺用品、书法用品等品类。\n\n一套视频制作逻辑，可以不断更换商品和主题。\n\n很多人还在花大量时间研究怎么用AI制作一部电影级短片。\n\n有人已经用一张图片、几句祝福语、一段背景音乐，开始在视频号上卖几十块钱的春联了！\n\n做AI搞钱项目，技术不一定要多先进，关键是你有没有找到愿意为产品付费的人群。",
+   "source": {
+    "id": "learnprompt",
+    "repo": "LearnPrompt/awesome-seedance",
+    "url": "https://github.com/LearnPrompt/awesome-seedance/blob/main/data/cases.json",
+    "license": "MIT"
+   },
+   "author": {
+    "name": "@RachidSettas",
+    "url": null
+   },
+   "title": "灯笼庭院中的红金春联",
+   "title_zh": "灯笼庭院中的红金春联",
+   "title_en": null,
+   "original_url": "https://x.com/RachidSettas/status/2138223571512205690",
+   "video_url": "https://media.goodcase.ai/cases/15561a0a6271.jpg",
+   "poster_url": null,
+   "model": "Seedance/Seedance 即梦",
+   "duration": null,
+   "ratio": null,
+   "image": null,
+   "category": "电影 / 剧情",
    "also_in": []
   }
  ]

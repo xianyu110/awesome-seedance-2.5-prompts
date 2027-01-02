@@ -1,7 +1,7 @@
 # 自动同步案例库（Seedance 2.5 / 2.5 Baseline）
 
 > 本页由 GitHub Actions 从多个公开上游仓库每日自动合并生成，按提示词去重并保留作者与来源署名。
-> 共 **2037** 条案例，最后同步：**2026-12-31**。结构化数据见 `data/cases.json`。
+> 共 **2043** 条案例，最后同步：**2027-01-02**。结构化数据见 `data/cases.json`。
 
 ## 案例目录
 
@@ -58,7 +58,7 @@
 - [可控编辑 2 输出](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group2/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
 - [可控编辑 1 输出](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/part2/group1/output.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
 
-### 动作 / 武打（928）
+### 动作 / 武打（932）
 
 - [奇幻宫殿爱情剧](https://x.com/Just_sharon7/status/2083122179693232612) — @Just_sharon7 · `Seedance 2.5 Baseline` · 来源 `beatapi`
 - [吉卜力风格森林烹饪动画](https://x.com/AIReelofficial/status/2079531584869548309) — @AIReelofficial · `Seedance 2.5` · 来源 `learnprompt`
@@ -988,6 +988,10 @@
 - [逃婚新娘在车内撞见同样逃婚的新郎](https://x.com/Just_sharon7/status/2135782830781182030) — @Just_sharon7 · `Seedance 2.5` · 来源 `learnprompt`
 - [圣诞教室奶油整蛊后缠进彩灯](https://x.com/alizagori1/status/2136733459309609158) — @alizagori1 · `Seedance 2.5` · 来源 `learnprompt`
 - [校园食堂里的酱料恶作剧与奶油反击](https://x.com/MalikAi883/status/2137480563514859662) — @MalikAi883 · `Seedance 2.5` · 来源 `learnprompt`
+- [校服女生庭院颜料泼水整蛊](https://x.com/MrAbviews/status/2138352253518151991) — @MrAbviews · `Seedance 2.5` · 来源 `learnprompt`
+- [校服少女黄桶恶作剧演变成公园水战](https://x.com/MalikAi883/status/2138586472790077468) — @MalikAi883 · `Seedance 2.5` · 来源 `learnprompt`
+- [紫光耳机少女在食堂教训校霸](https://x.com/Anayaa026/status/2138591070527398150) — @Anayaa026 · `Seedance 2.5` · 来源 `learnprompt`
+- [逼真网球观众 DV 风格视频](https://x.com/AYi_AInotes/status/2073076344582234357) — @AYi_AInotes · `Seedance 2.5` · 来源 `learnprompt`
 
 ### 动漫 / 风格化（7）
 
@@ -1120,7 +1124,7 @@
 - [十人偶像演唱会](https://x.com/WORLDCOINPEPE/status/2083199858928955627) — WORLDCOINPEPE · `Seedance 2.5` · 来源 `xianyu25`
 - [视觉特效 1](https://ark-common-storage-prod-cn-beijing.tos-cn-beijing.volces.com/presets/experience/gen_video/model-promotion/seedance-2-5/ugc/16-9/169-1.mp4) · `Seedance 2.5` · 来源 `evolink` · 仅链接
 
-### 电影 / 剧情（873）
+### 电影 / 剧情（875）
 
 - [日本映画『グレート・フラッド』のメイキング映像がついに一般公開されました。このようなシーンがどのように作られているのかがわかります。 But Here'S Th](https://x.com/mrdejie/status/2086264600304243069) — mrdejie · `Seedance 2.5` · 来源 `xianyu25`
 - [Seedance 2.5 Philippines: I Made A Coffee Commercial](https://x.com/PinoyAIFilms11/status/2086274886067237222) — PinoyAIFilms11 · `Seedance 2.5` · 来源 `xianyu25`
@@ -1995,6 +1999,8 @@
 - [雪夜女孩帮迷路小驯鹿找到圣诞老人](https://x.com/ItsAnayaNoor/status/2136693904502325548) — @ItsAnayaNoor · `Seedance 2.5` · 来源 `learnprompt`
 - [雨夜伦敦，老伞贩赠出最后一把伞](https://x.com/0xDripz/status/2137470861812940858) — @0xDripz · `Seedance 2.5` · 来源 `learnprompt`
 - [女学生从教室走到海边铁道的一天](https://x.com/ItsAnayaNoor/status/2137412596412097017) — @ItsAnayaNoor · `Seedance 2.5` · 来源 `learnprompt`
+- [黑大衣少女独行茫茫雪原](https://x.com/ZyrenaNoor/status/2138145665750274234) — @ZyrenaNoor · `Seedance 2.5` · 来源 `learnprompt`
+- [灯笼庭院中的红金春联](https://x.com/RachidSettas/status/2138223571512205690) — @RachidSettas · `Seedance/Seedance 即梦` · 来源 `learnprompt`
 
 ### 角色 / 一致性（32）
 
@@ -2073,7 +2079,7 @@
 
 | 来源仓库 | 许可 | 完整提示词 | 仅链接 |
 |---|---|---:|---:|
-| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 1014 | 0 |
+| [learnprompt](https://github.com/LearnPrompt/awesome-seedance) | MIT | 1020 | 0 |
 | [xianyu25](https://github.com/xianyu110/awesome-seedance-2.5) | MIT | 930 | 0 |
 | [beatapi](https://github.com/BeatAPI/awesome-seedance-2-6-prompts) | MIT | 57 | 0 |
 | [evolink](https://github.com/Evolink-AI/awesome-seedance-2.6-guides) | CC-BY-4.0 | 0 | 36 |
